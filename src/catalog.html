@@ -46,11 +46,90 @@
 										class = "link link--white"
 										href = "catalog.html"
 								>Каталог</a >
-								<a
-										class = "link link--white"
-										href = "cart.html"
-										id = "cart-link"
-								>Корзина</a >
+								<div class = "cart-preview">
+									<a
+											class = "link link--white"
+											href = "cart.html"
+										>Корзина</a >
+									<section
+											aria-label = "Корзина"
+											class = "cart-modal"
+									>
+										<div class = "cart-modal__container">
+											<div class = "cart-item">
+												<div class = "cart-item__image-wrapper">
+													<img
+															alt = "Стол MENU"
+															class = "cart-item__image"
+															src = "img/catalog/catalog_item_table_menu.jpg"
+													>
+												</div >
+												<div class = "cart-item__info">
+													<h3 class = "cart-item__name">Стол MENU</h3 >
+													<span class = "cart-item__price">34 000 руб.</span >
+													<div class = "cart-item__actions">
+														<a class = "link link--black cart-item__action">Избранное</a >
+														<a class = "link link--black cart-item__action">Удалить</a >
+													</div >
+												</div >
+												<div class = "cart-item__quantity">
+													<span class = "cart-item__quantity-value">1</span >
+													<div class = "cart-item__quantity-button-container">
+														<button
+																class = "cart-item__quantity-button"
+														>
+															+
+														</button >
+														<button
+																class = "cart-item__quantity-button"
+														>
+															-
+														</button >
+													</div >
+												</div >
+											</div >
+											<div class = "cart-item">
+												<div class = "cart-item__image-wrapper">
+													<img
+															alt = "Стол MENU"
+															class = "cart-item__image"
+															src = "img/catalog/catalog_item_table_menu.jpg"
+													>
+												</div >
+												<div class = "cart-item__info">
+													<h3 class = "cart-item__name">Стол MENU</h3 >
+													<span class = "cart-item__price">34 000 руб.</span >
+													<div class = "cart-item__actions">
+														<a class = "link link--black cart-item__action">Избранное</a >
+														<a class = "link link--black cart-item__action">Удалить</a >
+													</div >
+												</div >
+												<div class = "cart-item__quantity">
+													<span class = "cart-item__quantity-value">1</span >
+													<div class = "cart-item__quantity-button-container">
+														<button
+																class = "cart-item__quantity-button"
+														>
+															+
+														</button >
+														<button
+																class = "cart-item__quantity-button"
+														>
+															-
+														</button >
+													</div >
+												</div >
+											</div >
+											<div class = "cart-total">
+												<div class = "cart-total__info">
+													<span class = "cart-total__label">Итого:</span >
+													<span class = "cart-total__price">68 000 руб.</span >
+												</div >
+												<a class = "cart-total__button">Оформить заказ</a >
+											</div >
+										</div >
+									</section >
+								</div >
 							</nav >
 						</header >
 						<div class = "hero">
@@ -421,121 +500,6 @@
 					</div >
 				</div >
 			</footer >
-
-			<dialog
-					aria-label = "Корзина"
-					class = "cart-modal"
-					id = "cart-modal"
-			>
-				<div class = "cart-modal__container">
-					<div class = "cart-item">
-						<div class = "cart-item__image-wrapper">
-							<img
-									alt = "Стол MENU"
-									class = "cart-item__image"
-									src = "img/catalog/catalog_item_table_menu.jpg"
-							>
-						</div >
-						<div class = "cart-item__info">
-							<h3 class = "cart-item__name">Стол MENU</h3 >
-							<span class = "cart-item__price">34 000 руб.</span >
-							<div class = "cart-item__actions">
-								<a class = "link link--black cart-item__action">Избранное</a >
-								<a class = "link link--black cart-item__action">Удалить</a >
-							</div >
-						</div >
-						<div class = "cart-item__quantity">
-							<span class = "cart-item__quantity-value">1</span >
-							<div class = "cart-item__quantity-button-container">
-								<button
-										class = "cart-item__quantity-button"
-								>
-									+
-								</button >
-								<button
-										class = "cart-item__quantity-button"
-								>
-									-
-								</button >
-							</div >
-						</div >
-					</div >
-					<div class = "cart-item">
-						<div class = "cart-item__image-wrapper">
-							<img
-									alt = "Стол MENU"
-									class = "cart-item__image"
-									src = "img/catalog/catalog_item_table_menu.jpg"
-							>
-						</div >
-						<div class = "cart-item__info">
-							<h3 class = "cart-item__name">Стол MENU</h3 >
-							<span class = "cart-item__price">34 000 руб.</span >
-							<div class = "cart-item__actions">
-								<a class = "link link--black cart-item__action">Избранное</a >
-								<a class = "link link--black cart-item__action">Удалить</a >
-							</div >
-						</div >
-						<div class = "cart-item__quantity">
-							<span class = "cart-item__quantity-value">1</span >
-							<div class = "cart-item__quantity-button-container">
-								<button
-										class = "cart-item__quantity-button"
-								>
-									+
-								</button >
-								<button
-										class = "cart-item__quantity-button"
-								>
-									-
-								</button >
-							</div >
-						</div >
-					</div >
-					<div class = "cart-total">
-						<div class = "cart-total__info">
-							<span class = "cart-total__label">Итого:</span >
-							<span class = "cart-total__price">68 000 руб.</span >
-						</div >
-						<a class = "cart-total__button">Оформить заказ</a >
-					</div >
-				</div >
-			</dialog >
-
-			<script >
-				let cartLink = document.getElementById('cart-link')
-				let modal = document.getElementById('cart-modal')
-
-				cartLink.addEventListener(
-					'mouseenter',
-					function () {
-						modal.showModal()
-						cartLink.classList.add('link--bold')
-					}
-				)
-
-				modal.addEventListener(
-					'click',
-					function (e) {
-						let rect = modal.getBoundingClientRect()
-						if (
-							e.clientX < rect.left ||
-							e.clientX > rect.right ||
-							e.clientY < rect.top ||
-							e.clientY > rect.bottom
-						) {
-							modal.close()
-						}
-					}
-				)
-
-				modal.addEventListener(
-					'close',
-					function () {
-						cartLink.classList.remove('link--bold')
-					}
-				)
-			</script >
 		</main >
 	</body >
 </html >

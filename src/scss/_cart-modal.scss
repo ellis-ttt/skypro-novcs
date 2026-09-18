@@ -1,19 +1,24 @@
 @use "variables" as *;
 @use "mixins" as *;
 
+.cart-preview {
+	position : relative;
+
+	&:hover .cart-modal {
+		display : block;
+	}
+}
+
 .cart-modal {
+	display    : none;
+	position   : absolute;
+	top        : 100%;
 	right      : 0;
 	overflow-y : auto;
-	max-width  : $container-max;
+	width      : $container-max;
 	max-height : 80vh;
-	margin     : $spacing-2xl auto;
 	padding    : $spacing-lg;
-	border     : none;
-	outline    : none;
-
-	&::backdrop {
-		background : transparent;
-	}
+	background : $color-white;
 
 	&__container {
 		@include flex-col($spacing-lg);
