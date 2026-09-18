@@ -1,0 +1,43 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+.hero {
+	@include flex-col($spacing-md);
+	padding         : $spacing-md 0 $spacing-2xl;
+	background-size : cover;
+
+	&--main {
+		height              : 735px;
+		background-image    : url("#{$img-path}hero-main.jpg");
+		background-repeat   : no-repeat;
+		background-position : center 25%;
+	}
+
+	&--catalog {
+		height            : 400px;
+		background-image  : url("#{$img-path}hero-catalog.jpg");
+		background-repeat : no-repeat;
+	}
+
+	&--cart {
+		height              : 400px;
+		background-image    : url("#{$img-path}hero-cart.jpg");
+		background-repeat   : no-repeat;
+		background-position : center 50%;
+	}
+
+	&__title {
+		font-size   : calc($font-size-3xl + #{$space-unit * 2});
+		font-weight : $font-weight-semibold;
+		line-height : 1.1;
+		max-width   : 765px;
+		color       : $color-white;
+	}
+
+	&__subtitle {
+		font-size   : $font-size-xl;
+		font-weight : $font-weight-regular;
+		line-height : $line-height-tight;
+		color       : $color-white;
+	}
+}

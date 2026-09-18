@@ -1,0 +1,21 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+.container {
+	width   : 100%;
+	padding : 0 calc(50% - $container-max);
+}
+
+.page {
+	@include flex-col($spacing-2xl);
+}
+
+.section {
+	@include flex-col;
+	align-items : center;
+
+	&__content {
+		@include flex-col($spacing-2xl);
+		width : 100%;
+	}
+}

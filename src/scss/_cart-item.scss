@@ -1,0 +1,112 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+.cart-item {
+	position    : relative;
+	display     : flex;
+	align-items : stretch;
+	gap         : $spacing-lg;
+
+	&__image-wrapper {
+		overflow         : hidden;
+		flex             : 0 0 $cart-thumbnail-size;
+		width            : $cart-thumbnail-size;
+		height           : $cart-thumbnail-size;
+		background-color : $color-gray-light;
+	}
+
+	&__image {
+		@include cover-image;
+	}
+
+	&__info {
+		@include flex-col($spacing-sm);
+		flex            : 1;
+		justify-content : space-between;
+	}
+
+	&__name {
+		font-size   : $font-size-2xl;
+		font-weight : $font-weight-medium;
+	}
+
+	&__price {
+		font-size   : $font-size-base;
+		font-weight : $font-weight-medium;
+	}
+
+	&__actions {
+		display : flex;
+		gap     : $spacing-lg;
+	}
+
+	&__action {
+		font-size       : $font-size-xs;
+		transition      : color 0.2s ease;
+		text-decoration : underline;
+		color           : $color-black;
+
+		&:hover {
+			text-decoration : none;
+		}
+	}
+
+	&__quantity {
+		display     : flex;
+		align-items : center;
+		align-self  : flex-start;
+		flex        : 0 0 auto;
+		margin-left : auto;
+		gap         : $qty-gap;
+
+		&-value {
+			min-width  : $qty-value-min-width;
+			text-align : center;
+		}
+
+		&-button-container {
+			display        : flex;
+			flex-direction : column;
+			gap            : $qty-gap;
+		}
+
+		&-button {
+			@include button-reset;
+			@include square($qty-arrow-size);
+			font-size       : 0;
+			display         : inline-flex;
+			align-items     : center;
+			justify-content : center;
+			cursor          : default;
+			color           : transparent;
+
+			&:first-child {
+				@include arrow-icon(
+							$qty-arrow-size,
+							$qty-arrow-stroke,
+							$color-gray, -45deg
+				);
+			}
+
+			&:last-child {
+				@include arrow-icon($qty-arrow-size, $qty-arrow-stroke, $color-gray, 135deg);
+			}
+		}
+	}
+
+	&--lg {
+		& .cart-item__image-wrapper {
+			flex   : 0 0 calc($cart-thumbnail-size * 1.5);
+			width  : calc($cart-thumbnail-size * 1.5);
+			height : calc($cart-thumbnail-size * 1.5);
+		}
+
+		& .cart-item__name {
+			font-size : $font-size-2xl;
+		}
+
+		& .cart-item__price {
+			font-size : $font-size-lg;
+		}
+	}
+}

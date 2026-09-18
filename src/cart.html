@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang = "ru">
+	<head >
+		<meta charset = "UTF-8">
+		<link
+				href = "./style.css"
+				rel = "stylesheet"
+		>
+		<link
+				href = "https://fonts.googleapis.com"
+				rel = "preconnect"
+		>
+		<link
+				crossorigin
+				href = "https://fonts.gstatic.com"
+				rel = "preconnect"
+		>
+		<link
+				href = "https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+				rel = "stylesheet"
+		>
+		<title >
+			Корзина
+		</title >
+	</head >
+	<body >
+		<main class = "page">
+			<section class = "hero hero--cart">
+				<div class = "container">
+					<div class = "section__content">
+						<header class = "header">
+							<img
+									alt = "logo"
+									class = "header__logo"
+									src = "./img/logo.svg"
+							>
+							<label >
+								<input
+										class = "header__search"
+										placeholder = "Поиск"
+										type = "text"
+								>
+							</label >
+							<nav class = "header__nav">
+								<a
+										class = "link link--white"
+										href = "catalog.html"
+									>Каталог</a >
+								<a
+										class = "link link--white"
+										href = "cart.html"
+										id = "cart-link"
+									>Корзина</a >
+							</nav >
+						</header >
+						<div class = "hero">
+							<h1 class = "hero__title">Корзина</h1 >
+						</div >
+					</div >
+				</div >
+			</section >
+
+			<section class = "section">
+				<div class = "container">
+					<div class = "cart">
+						<div class = "cart__columns">
+						<div class = "cart__main">
+							<div class = "cart__list">
+								<div class = "cart-item cart-item--lg">
+									<div class = "cart-item__image-wrapper">
+										<img
+												alt = "Стол MENU"
+												class = "cart-item__image"
+												src = "img/catalog/catalog_item_table_menu.jpg"
+											>
+									</div >
+									<div class = "cart-item__info">
+										<h3 class = "cart-item__name">Стол MENU</h3 >
+										<span class = "cart-item__price">34 000 руб.</span >
+										<div class = "cart-item__actions">
+											<a class = "link link--black cart-item__action">Избранное</a >
+											<a class = "link link--black cart-item__action">Удалить</a >
+										</div >
+									</div >
+									<div class = "cart-item__quantity">
+										<span class = "cart-item__quantity-value">1</span >
+										<div class = "cart-item__quantity-button-container">
+											<button class = "cart-item__quantity-button">+</button >
+											<button class = "cart-item__quantity-button">-</button >
+										</div >
+									</div >
+								</div >
+								<div class = "cart-item cart-item--lg">
+									<div class = "cart-item__image-wrapper">
+										<img
+												alt = "Диван Nastan"
+												class = "cart-item__image"
+												src = "img/catalog/catalog_item_sofa_nastan.jpg"
+											>
+									</div >
+									<div class = "cart-item__info">
+										<h3 class = "cart-item__name">Диван Nastan</h3 >
+										<span class = "cart-item__price">52 000 руб.</span >
+										<div class = "cart-item__actions">
+											<a class = "link link--black cart-item__action">Избранное</a >
+											<a class = "link link--black cart-item__action">Удалить</a >
+										</div >
+									</div >
+									<div class = "cart-item__quantity">
+										<span class = "cart-item__quantity-value">2</span >
+										<div class = "cart-item__quantity-button-container">
+											<button class = "cart-item__quantity-button">+</button >
+											<button class = "cart-item__quantity-button">-</button >
+										</div >
+									</div >
+								</div >
+							</div >
+							<div class = "cart__actions">
+								<a class = "cart__action-button">Очистить корзину</a >
+								<a class = "cart__action-button">Продолжить покупки</a >
+							</div >
+						</div >
+						<aside class = "cart__aside">
+							<h3 class = "cart__title">Оформление заказа</h3 >
+							<form class = "cart__form">
+								<input class = "cart__input" placeholder = "Имя Фамилия" type = "text">
+								<input class = "cart__input" placeholder = "+7 904 000 80 80" type = "tel">
+								<input class = "cart__input" placeholder = "Адрес доставки" type = "text">
+							</form>
+							<div class = "cart-total">
+								<div class = "cart-total__info">
+									<span class = "cart-total__label">Итого:</span >
+									<span class = "cart-total__price">128 000 руб.</span >
+								</div >
+								<a class = "cart__checkout-btn">Оформить заказ</a >
+							</div >
+						</aside >
+					</div >
+					</div >
+				</div >
+			</section >
+
+			<footer class = "footer">
+				<div class = "container">
+					<div class = "footer__content">
+						<div >
+							<img
+									alt = "logo"
+									src = "./img/logo-dark.svg"
+							>
+						</div >
+						<nav class = "footer__menu">
+							<h2 class = "footer__menu-title">Меню</h2 >
+							<a
+									class = "footer__menu-link"
+									href = "#"
+							>
+								Главная
+							</a >
+							<a
+									class = "footer__menu-link"
+									href = "catalog.html"
+							>
+								Каталог
+							</a >
+							<a
+									class = "footer__menu-link"
+									href = "cart.html"
+							>
+								Корзина
+							</a >
+						</nav >
+						<nav class = "footer__menu">
+							<h2 class = "footer__menu-title">Контакты</h2 >
+							<a
+									class = "footer__menu-link"
+									href = "tel:+79088008080"
+							>
+								+7 908 800 80 80
+							</a >
+							<a
+									class = "footer__menu-link"
+									href = "mailto:help@interier.com"
+							>
+								help@interier.com
+							</a >
+							<div class = "social">
+								<img
+										alt = "VK"
+										class = "social__icon"
+										src = "./img/vk.svg"
+								>
+								<img
+										alt = "Telegram"
+										class = "social__icon"
+										src = "./img/telegram.svg"
+								>
+								<img
+										alt = "Dzen"
+										class = "social__icon"
+										src = "./img/dzen.svg"
+								>
+							</div >
+						</nav >
+						<div class = "subscribe">
+							<label
+									class = "subscribe__label"
+									for = "subscribe"
+							>
+								Получайте наши новости и обновления
+							</label >
+							<input
+									class = "subscribe__input"
+									id = "subscribe"
+									placeholder = "Ваш e-mail"
+									type = "email"
+							>
+							<a class = "subscribe__button">Подписаться</a >
+						</div >
+					</div >
+				</div >
+			</footer >
+		</main>
+	</body >
+</html >

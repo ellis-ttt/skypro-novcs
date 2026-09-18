@@ -1,0 +1,30 @@
+
+@use "variables" as *;
+
+.header {
+	display         : flex;
+	justify-content : space-between;
+	padding         : $spacing-md 0;
+	border-bottom   : 1px solid $color-white;
+	place-items     : center;
+
+	&__search {
+		width         : 288px;
+		height        : $space-unit * 5 + 1px;
+		padding       : $spacing-xs $spacing-lg;
+		color         : $color-white;
+		border        : none;
+		border-radius : $border-radius-lg;
+		outline       : 1px solid $color-white;
+		background    : transparent;
+
+		&::placeholder {
+			color : $color-white;
+		}
+	}
+
+	&__nav {
+		display : flex;
+		gap     : $spacing-lg;
+	}
+}

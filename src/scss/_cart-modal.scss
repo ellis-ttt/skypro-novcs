@@ -1,0 +1,72 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+.cart-modal {
+	right      : 0;
+	overflow-y : auto;
+	max-width  : $container-max;
+	max-height : 80vh;
+	margin     : $spacing-2xl auto;
+	padding    : $spacing-lg;
+	border     : none;
+	outline    : none;
+
+	&::backdrop {
+		background : transparent;
+	}
+
+	&__container {
+		@include flex-col($spacing-lg);
+	}
+
+	&__title {
+		font-size   : $font-size-3xl;
+		font-weight : $font-weight-semibold;
+	}
+}
+
+
+.cart-total {
+	display         : flex;
+	align-items     : center;
+	flex-flow       : column nowrap;
+	justify-content : space-between;
+	gap             : $spacing-lg;
+
+	&__info {
+		display     : flex;
+		align-items : baseline;
+		gap         : $spacing-md;
+	}
+
+	&__label {
+		font-size   : $font-size-xl;
+		font-weight : $font-weight-regular;
+		color       : $color-black;
+	}
+
+	&__price {
+		font-size   : $font-size-xl;
+		font-weight : $font-weight-regular;
+		color       : $color-black;
+	}
+
+	&__button {
+		@include button-reset;
+		display         : inline-flex;
+		align-items     : center;
+		justify-content : center;
+		@include pad($spacing-xs, $space-unit * 3);
+		cursor          : pointer;
+		text-decoration : none;
+		color           : $color-black;
+		border          : 1px solid $color-black;
+		border-radius   : $border-radius-md;
+		background      : transparent;
+
+		&:hover {
+			color      : $color-white;
+			background : $color-black;
+		}
+	}
+}

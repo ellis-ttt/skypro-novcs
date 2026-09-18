@@ -1,0 +1,76 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+.footer {
+	display         : flex;
+	justify-content : center;
+	padding         : $spacing-lg 0 $spacing-2xl;
+	background      : $color-gray-light;
+
+	&__content {
+		display         : flex;
+		justify-content : space-between;
+		width           : 100%;
+	}
+
+	&__menu {
+		font-size      : $font-size-sm;
+		@include flex-col($spacing-sm);
+
+		&-title {
+			font-size   : $font-size-xl;
+			font-weight : $font-weight-medium;
+		}
+
+		&-link {
+			text-decoration : none;
+			color           : $color-gray-dark;
+
+			&:hover {
+				text-decoration : underline;
+			}
+		}
+	}
+}
+
+.social {
+	display : flex;
+	gap     : $space-unit * 2.5;
+}
+
+.subscribe {
+	@include flex-col($spacing-xs);
+
+	&__label {
+		font-size : $font-size-xs;
+	}
+
+	&__input {
+		height        : $space-unit * 5;
+		@include pad-inline(($space-unit * 2) + 1px);
+			border        : 1px solid $color-gray;
+			border-radius : $border-radius-md;
+
+			&::placeholder {
+				color : $color-gray;
+			}
+	}
+
+	&__button {
+		font-size       : $font-size-xs;
+		@include flex-center;
+		height          : $space-unit * 5;
+		@include pad-inline(($space-unit * 2) + 1px);
+		cursor          : pointer;
+		text-decoration : none;
+		color           : inherit;
+		border          : none;
+		border-radius   : $border-radius-md;
+		background      : $color-transparent-light;
+
+		&:hover {
+			color      : $color-white;
+			background : $color-black;
+		}
+	}
+}

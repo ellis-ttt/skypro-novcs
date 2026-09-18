@@ -1,0 +1,80 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+.product-card {
+	@include flex-col($space-unit * 1.25);
+
+	&__image-wrapper {
+		position        : relative;
+		overflow        : hidden;
+		height          : 250px;
+		animation       : gradient-scroll 2s linear infinite;
+		background      : linear-gradient($color-gray, $color-white, $color-gray);
+		background-size : 100% 200%;
+
+		&:hover .product-card__actions {
+			opacity: 1;
+		}
+	}
+
+	&__image {
+		@include cover-image;
+	}
+
+	&__name {
+		font-size   : $font-size-xl;
+		font-weight : $font-weight-medium;
+	}
+
+	&__description {
+		font-size : $font-size-sm;
+		color     : $color-gray;
+	}
+
+	&__prices {
+		display : flex;
+		gap     : $spacing-lg;
+	}
+
+	&__price {
+		font-size   : $font-size-xl;
+		font-weight : $font-weight-medium;
+
+		&--old {
+			text-decoration : line-through;
+			color           : $color-gray-dark;
+		}
+	}
+
+	&__actions {
+		position   : absolute;
+		top        : $spacing-sm;
+		right      : $spacing-sm;
+		display    : flex;
+		gap        : $spacing-xs;
+		opacity    : 0;
+		transition  : opacity 0.2s ease;
+	}
+
+	&__action-btn {
+		@include button-reset;
+		@include square($space-unit * 4);
+		background-color: $color-white;
+		border-radius: $spacing-xs;
+		cursor: pointer;
+		transition: background-color 0.2s ease;
+
+		&:hover {
+			background-color: $color-gray-light;
+		}
+	}
+}
+
+@keyframes gradient-scroll {
+	from {
+		background-position-y : 0;
+	}
+	to {
+		background-position-y : 200%;
+	}
+}

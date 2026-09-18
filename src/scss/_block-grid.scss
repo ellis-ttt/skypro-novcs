@@ -1,0 +1,22 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+.block {
+	@include flex-col($spacing-lg);
+ 
+	&__title {
+		font-size   : $font-size-3xl;
+		font-weight : $font-weight-semibold;
+	}
+}
+
+.grid {
+	display   : flex;
+	flex-wrap : wrap;
+	gap       : $spacing-xl $spacing-lg;
+
+	&--catalog .product-card {
+		flex      : 1 1 calc(33.333% - ($space-unit * 2.75));
+		min-width : 0;
+	}
+}

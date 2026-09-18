@@ -1,0 +1,46 @@
+$img-path                : './img/';
+
+$color-white             : #ffffff;
+$color-black             : #000000;
+$color-gray-light        : #f7f6f6;
+$color-gray              : #c4c4c4;
+$color-gray-dark         : #888888;
+$color-transparent-light : rgba(222, 215, 215, 0.41);
+
+$space-unit              : 8px;
+$spacing-xs              : $space-unit;
+$spacing-sm              : $space-unit * 1.5;
+$spacing-md              : $space-unit * 2;
+$spacing-lg              : $space-unit * 4;
+$spacing-xl              : $space-unit * 6;
+$spacing-2xl             : $space-unit * 8;
+
+$container-max           : 600px;
+
+$border-radius-lg        : $space-unit * 2.5;
+$border-radius-md        : $space-unit * 2;
+
+$qty-arrow-size          : $space-unit * 0.75;
+$qty-arrow-stroke        : $space-unit * 0.25;
+$qty-gap                 : $spacing-sm;
+$qty-value-min-width     : $space-unit * 3;
+
+$cart-thumbnail-size     : $space-unit * 15;
+
+$font-family-base        : "Montserrat", sans-serif;
+$font-weight-regular     : 400;
+$font-weight-medium      : 500;
+$font-weight-semibold    : 600;
+$font-weight-bold        : 700;
+
+$font-size-xs            : $space-unit * 1.5;
+$font-size-sm            : $space-unit * 1.75;
+$font-size-base          : $space-unit * 2;
+$font-size-lg            : $space-unit * 2.25;
+$font-size-xl            : $space-unit * 3;
+$font-size-2xl           : $space-unit * 4;
+$font-size-3xl           : $space-unit * 6;
+
+$line-height-tight       : 1.2;
+$line-height-base        : 1.5;
+$line-height-relaxed     : 1.75;

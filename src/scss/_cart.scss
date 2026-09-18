@@ -1,0 +1,57 @@
+@use "variables" as *;
+@use "mixins" as *;
+@use "cart-modal";
+
+.cart {
+	&__columns {
+		display     : flex;
+		align-items : flex-start;
+		gap         : $spacing-xl;
+	}
+
+	&__main {
+		@include flex-col($spacing-xl);
+		flex : 2 1 0;
+	}
+
+	&__list {
+		@include flex-col($spacing-lg);
+	}
+
+	&__actions {
+		display : flex;
+		gap     : $spacing-md;
+	}
+
+	&__action-button {
+		@extend .cart-total__button;
+	}
+
+	&__aside {
+		@include flex-col($spacing-lg);
+		flex : 1 1 0;
+	}
+
+	&__title {
+		font-size   : $font-size-lg;
+		font-weight : $font-weight-medium;
+	}
+
+	&__form {
+		@include flex-col($spacing-md);
+	}
+
+	&__input {
+		font-size     : $font-size-base;
+		padding       : $spacing-sm $spacing-md;
+		border        : 1px solid $color-gray;
+		border-radius : $border-radius-md;
+		background    : $color-white;
+	}
+
+	&__checkout-btn {
+		@extend .cart-total__button;
+		font-size : $font-size-base;
+		@include pad($space-unit * 1.25, $space-unit * 15);
+	}
+}

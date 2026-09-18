@@ -1,0 +1,26 @@
+@use "variables" as *;
+
+.link {
+	text-decoration : none;
+	color           : inherit;
+
+	&:hover {
+		text-decoration : underline;
+	}
+
+	&--underlined {
+		text-decoration : underline;
+
+		&:hover {
+			text-decoration : none;
+		}
+	}
+
+	&--white {
+		color : $color-white;
+	}
+
+	&--black {
+		color : $color-black;
+	}
+}
