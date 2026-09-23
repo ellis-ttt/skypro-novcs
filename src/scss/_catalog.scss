@@ -56,10 +56,10 @@
 		top                 : 50%;
 		right               : $spacing-md;
 		@include square($space-unit * 1.5);
-		content             : '';
+		content          : "";
 		transform           : translateY(-50%);
 		pointer-events      : none;
-		background-image    : url('#{$img-path}dropdown-arrow.svg');
+		background-image : url("#{$img-path}dropdown-arrow.svg");
 		background-repeat   : no-repeat;
 		background-position : center;
 	}

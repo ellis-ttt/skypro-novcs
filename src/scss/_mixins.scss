@@ -1,70 +1,70 @@
 @use "variables" as *;
 
 @mixin flex-col($gap: null) {
-  display: flex;
-  flex-direction: column;
-  @if $gap != null {
-    gap: $gap;
-  }
+	display        : flex;
+	flex-direction : column;
+	@if $gap != null {
+		gap : $gap;
+	}
 }
 
 @mixin flex-center {
-  display: flex;
-  align-items: center;
-  justify-content: center;
+	display         : flex;
+	align-items     : center;
+	justify-content : center;
 }
 
 @mixin cover-image {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+	width      : 100%;
+	height     : 100%;
+	object-fit : cover;
 }
 
 @mixin button-reset {
-  appearance: none;
-  background: transparent;
-  border: none;
-  padding: 0;
-  margin: 0;
-  font: inherit;
-  color: inherit;
-  line-height: 1;
-  outline: none;
+	appearance  : none;
+	background  : transparent;
+	border      : none;
+	padding     : 0;
+	margin      : 0;
+	font        : inherit;
+	color       : inherit;
+	line-height : 1;
+	outline     : none;
 }
 
 @mixin square($size) {
-  width: $size;
-  height: $size;
+	width  : $size;
+	height : $size;
 }
 
 @mixin arrow-icon($size, $stroke, $color, $rotation) {
-  @include square($size);
-  position: relative;
-  font-size: 0;
-  &::before {
-    content: "";
-    display: block;
-    width: 100%;
-    height: 100%;
-    box-sizing: border-box;
-    border: $stroke solid transparent;
-    border-top-color: $color;
-    border-right-color: $color;
-    transform: rotate($rotation);
-    transform-origin: 50% 50%;
-  }
+	@include square($size);
+	position  : relative;
+	font-size : 0;
+	&::before {
+		content            : "";
+		display            : block;
+		width              : 100%;
+		height             : 100%;
+		box-sizing         : border-box;
+		border             : $stroke solid transparent;
+		border-top-color   : $color;
+		border-right-color : $color;
+		transform          : rotate($rotation);
+		transform-origin   : 50% 50%;
+	}
 }
 
 @mixin pad($py, $px) {
-  padding: $py $px;
+	padding : $py $px;
 }
 
 @mixin pad-inline($px) {
-  padding-left: $px;
-  padding-right: $px;
+	padding-left  : $px;
+	padding-right : $px;
 }
 
 @mixin pad-block($py) {
-  padding-top: $py;
-  padding-bottom: $py;
+	padding-top    : $py;
+	padding-bottom : $py;
 }

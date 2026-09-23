@@ -14,21 +14,21 @@
 	}
 
 	&__menu {
-		font-size      : $font-size-sm;
+		font-size : $font-size-sm;
 		@include flex-col($spacing-sm);
+	}
 
-		&-title {
-			font-size   : $font-size-xl;
-			font-weight : $font-weight-medium;
-		}
+	&__menu-title {
+		font-size   : $font-size-xl;
+		font-weight : $font-weight-medium;
+	}
 
-		&-link {
-			text-decoration : none;
-			color           : $color-gray-dark;
+	&__menu-link {
+		text-decoration : none;
+		color           : $color-gray-dark;
 
-			&:hover {
-				text-decoration : underline;
-			}
+		&:hover {
+			text-decoration : underline;
 		}
 	}
 }
@@ -48,12 +48,12 @@
 	&__input {
 		height        : $space-unit * 5;
 		@include pad-inline(($space-unit * 2) + 1px);
-			border        : 1px solid $color-gray;
-			border-radius : $border-radius-md;
+		border        : 1px solid $color-gray;
+		border-radius : $border-radius-md;
 
-			&::placeholder {
-				color : $color-gray;
-			}
+		&::placeholder {
+			color : $color-gray;
+		}
 	}
 
 	&__button {

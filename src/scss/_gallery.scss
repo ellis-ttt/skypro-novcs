@@ -10,11 +10,11 @@
 }
 
 .gallery-card {
-	position        : relative;
+	position   : relative;
 	@include flex-center;
-	overflow        : hidden;
-	height          : 415px;
-	background      : $color-gray;
+	overflow   : hidden;
+	height     : 415px;
+	background : $color-gray;
 
 	&:nth-child(1),
 	&:nth-child(2) {
@@ -28,11 +28,11 @@
 	}
 
 	&__image {
-		position   : absolute;
-		top        : 0;
-		left       : 0;
+		position : absolute;
+		top      : 0;
+		left     : 0;
 		@include cover-image;
-		filter     : brightness(0.75);
+		filter   : brightness(0.75);
 	}
 
 	&__text {

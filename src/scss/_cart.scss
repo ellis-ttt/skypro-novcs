@@ -10,7 +10,7 @@
 	}
 
 	&__main {
-		@include flex-col($spacing-xl);
+		@include flex-col($spacing-lg-xl);
 		flex : 2 1 0;
 	}
 
@@ -25,33 +25,75 @@
 
 	&__action-button {
 		@extend .cart-total__button;
+		height    : 37px;
+		width     : 200px;
+		text-wrap : nowrap;
+		font-size : $font-size-sm;
 	}
 
 	&__aside {
-		@include flex-col($spacing-lg);
-		flex : 1 1 0;
+		@include flex-col;
+		flex             : 1 1 0;
+		background-color : $color-gray-light;
+		padding          : 42px 30px;
+		border-radius    : 20px;
+
+		& > * + * {
+			margin-top : $spacing-2xl;
+		}
+
+		& > .cart__title + .cart__form {
+			margin-top : $spacing-lg-xl;
+		}
 	}
 
 	&__title {
-		font-size   : $font-size-lg;
-		font-weight : $font-weight-medium;
+		font-size   : $font-size-2xl;
+		font-weight : $font-weight-bold;
+		align-self  : center;
+		padding     : 0 30px;
+		text-wrap   : nowrap;
 	}
 
 	&__form {
-		@include flex-col($spacing-md);
+		@include flex-col($spacing-lg-xl);
 	}
 
 	&__input {
-		font-size     : $font-size-base;
-		padding       : $spacing-sm $spacing-md;
-		border        : 1px solid $color-gray;
-		border-radius : $border-radius-md;
-		background    : $color-white;
+		font-size    : $font-size-sm;
+		font-weight  : $font-weight-regular;
+		font-family  : $font-family-base;
+		padding      : 0;
+		background   : transparent;
+		border-width : 0 0 1px 0;
+
+		&::placeholder {
+			color : $color-black;
+		}
+	}
+
+	&__label {
+		font-size   : $font-size-base;
+		font-weight : $font-weight-regular;
+		color       : $color-black;
+
+		&--quantity {
+			width      : ($qty-value-min-width / 2 + $qty-gap + $qty-arrow-size) * 2;
+			text-align : center;
+			text-wrap  : nowrap;
+		}
+	}
+
+	&__label-container {
+		display         : flex;
+		flex-flow       : row nowrap;
+		justify-content : space-between;
 	}
 
 	&__checkout-btn {
 		@extend .cart-total__button;
 		font-size : $font-size-base;
 		@include pad($space-unit * 1.25, $space-unit * 15);
+		text-wrap : nowrap;
 	}
 }

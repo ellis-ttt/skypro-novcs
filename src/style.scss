@@ -1,6 +1,7 @@
 @use "scss/variables" as *;
 @use "scss/mixins" as *;
 @use "scss/base";
+@use "scss/links";
 @use "scss/layout";
 @use "scss/hero";
 @use "scss/header";
@@ -11,5 +12,4 @@
 @use "scss/cart-modal";
 @use "scss/cart";
 @use "scss/footer";
-@use "scss/links";
 @use "scss/block-grid";

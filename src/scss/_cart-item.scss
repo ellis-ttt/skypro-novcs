@@ -26,8 +26,13 @@
 	}
 
 	&__name {
-		font-size   : $font-size-2xl;
+		font-size : $font-size-xl;
 		font-weight : $font-weight-medium;
+	}
+
+	&__description {
+		font-size : $font-size-sm;
+		color     : $color-gray-dark;
 	}
 
 	&__price {
@@ -41,13 +46,12 @@
 	}
 
 	&__action {
-		font-size       : $font-size-xs;
-		transition      : color 0.2s ease;
-		text-decoration : underline;
-		color           : $color-black;
+		font-size  : $font-size-xs;
+		transition : color 0.2s ease;
+		color      : $color-black;
 
 		&:hover {
-			text-decoration : none;
+			cursor : pointer;
 		}
 	}
 
@@ -58,39 +62,41 @@
 		flex        : 0 0 auto;
 		margin-left : auto;
 		gap         : $qty-gap;
+	}
 
-		&-value {
-			min-width  : $qty-value-min-width;
-			text-align : center;
+	&__quantity-value {
+		min-width   : $qty-value-min-width;
+		text-align  : center;
+		font-weight : $font-weight-semibold;
+		font-size   : $font-size-sm;
+	}
+
+	&__quantity-button-container {
+		display        : flex;
+		flex-direction : column;
+		gap            : $qty-gap;
+	}
+
+	&__quantity-button {
+		@include button-reset;
+		@include square($qty-arrow-size);
+		font-size       : 0;
+		display         : inline-flex;
+		align-items     : center;
+		justify-content : center;
+		cursor          : default;
+		color           : transparent;
+
+		&:first-child {
+			@include arrow-icon(
+					$qty-arrow-size,
+					$qty-arrow-stroke,
+					$color-gray, -45deg
+			);
 		}
 
-		&-button-container {
-			display        : flex;
-			flex-direction : column;
-			gap            : $qty-gap;
-		}
-
-		&-button {
-			@include button-reset;
-			@include square($qty-arrow-size);
-			font-size       : 0;
-			display         : inline-flex;
-			align-items     : center;
-			justify-content : center;
-			cursor          : default;
-			color           : transparent;
-
-			&:first-child {
-				@include arrow-icon(
-							$qty-arrow-size,
-							$qty-arrow-stroke,
-							$color-gray, -45deg
-				);
-			}
-
-			&:last-child {
-				@include arrow-icon($qty-arrow-size, $qty-arrow-stroke, $color-gray, 135deg);
-			}
+		&:last-child {
+			@include arrow-icon($qty-arrow-size, $qty-arrow-stroke, $color-gray, 135deg);
 		}
 	}
 
@@ -102,7 +108,7 @@
 		}
 
 		& .cart-item__name {
-			font-size : $font-size-2xl;
+			font-size : $font-size-xl;
 		}
 
 		& .cart-item__price {

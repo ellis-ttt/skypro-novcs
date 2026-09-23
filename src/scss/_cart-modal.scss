@@ -36,7 +36,7 @@
 	align-items     : center;
 	flex-flow       : column nowrap;
 	justify-content : space-between;
-	gap             : $spacing-lg;
+	gap : $spacing-md;
 
 	&__info {
 		display     : flex;
@@ -52,7 +52,7 @@
 
 	&__price {
 		font-size   : $font-size-xl;
-		font-weight : $font-weight-regular;
+		font-weight : $font-weight-medium;
 		color       : $color-black;
 	}
 
@@ -61,12 +61,13 @@
 		display         : inline-flex;
 		align-items     : center;
 		justify-content : center;
+		font-family   : $font-family-base;
 		@include pad($spacing-xs, $space-unit * 3);
 		cursor          : pointer;
 		text-decoration : none;
 		color           : $color-black;
 		border          : 1px solid $color-black;
-		border-radius   : $border-radius-md;
+		border-radius : $border-radius-xl;
 		background      : transparent;
 
 		&:hover {
