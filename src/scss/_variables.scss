@@ -1,4 +1,4 @@
-$img-path         : "./img/";
+$img-path                : "./img/";
 
 $color-white             : #ffffff;
 $color-black             : #000000;
@@ -12,7 +12,7 @@ $spacing-xs              : $space-unit;
 $spacing-sm              : $space-unit * 1.5;
 $spacing-md              : $space-unit * 2;
 $spacing-lg              : $space-unit * 4;
-$spacing-lg-xl    : $space-unit * 5;
+$spacing-lg-xl           : $space-unit * 5;
 $spacing-xl              : $space-unit * 6;
 $spacing-2xl             : $space-unit * 8;
 
@@ -20,12 +20,16 @@ $container-max           : 600px;
 
 $border-radius-lg        : $space-unit * 2.5;
 $border-radius-md        : $space-unit * 2;
-$border-radius-xl : $space-unit * 5;
+$border-radius-xl        : $space-unit * 5;
 
 $qty-arrow-size          : $space-unit * 0.75;
 $qty-arrow-stroke        : $space-unit * 0.25;
 $qty-gap                 : $spacing-sm;
 $qty-value-min-width     : $space-unit * 3;
+$qty-container-width     : 71px;
+$qty-container-height    : 51px;
+$qty-container-gap       : 21px;
+$qty-container-radius    : 6px;
 
 $cart-thumbnail-size     : $space-unit * 15;
 

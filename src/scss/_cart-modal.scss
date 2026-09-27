@@ -36,7 +36,7 @@
 	align-items     : center;
 	flex-flow       : column nowrap;
 	justify-content : space-between;
-	gap : $spacing-md;
+	gap             : $spacing-md;
 
 	&__info {
 		display     : flex;
@@ -61,14 +61,15 @@
 		display         : inline-flex;
 		align-items     : center;
 		justify-content : center;
-		font-family   : $font-family-base;
+		font-family     : $font-family-base;
 		@include pad($spacing-xs, $space-unit * 3);
 		cursor          : pointer;
 		text-decoration : none;
 		color           : $color-black;
 		border          : 1px solid $color-black;
-		border-radius : $border-radius-xl;
+		border-radius   : $border-radius-xl;
 		background      : transparent;
+		width           : 318px;
 
 		&:hover {
 			color      : $color-white;
