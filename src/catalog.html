@@ -165,6 +165,413 @@
 										<option>Скидки</option>
 										<option>В наличии</option>
 									</select>
+									<form
+											class="filter"
+											method="get"
+									>
+										<div class="filter__content">
+											<div class="filter__columns">
+												<div class="filter__column">
+													<fieldset class="filter__group">
+														<legend class="filter__legend">Сроки доставки</legend>
+														<div class="filter__options">
+															<div class="filter__option">
+																<input
+																		checked
+																		class="filter__input"
+																		id="delivery-any"
+																		name="delivery"
+																		type="radio"
+																		value="неважно"
+																>
+																<label
+																		class="filter__label"
+																		for="delivery-any"
+																>Неважно</label>
+															</div>
+															<div class="filter__option">
+																<input
+																		class="filter__input"
+																		id="delivery-today"
+																		name="delivery"
+																		type="radio"
+																		value="сегодня"
+																>
+																<label
+																		class="filter__label"
+																		for="delivery-today"
+																>Сегодня</label>
+															</div>
+															<div class="filter__option">
+																<input
+																		class="filter__input"
+																		id="delivery-tomorrow"
+																		name="delivery"
+																		type="radio"
+																		value="завтра"
+																>
+																<label
+																		class="filter__label"
+																		for="delivery-tomorrow"
+																>Завтра</label>
+															</div>
+															<div class="filter__option">
+																<input
+																		class="filter__input"
+																		id="delivery-3-days"
+																		name="delivery"
+																		type="radio"
+																		value="до трех дней"
+																>
+																<label
+																		class="filter__label"
+																		for="delivery-3-days"
+																>До 3 дней</label>
+															</div>
+															<div class="filter__option">
+																<input
+																		class="filter__input"
+																		id="delivery-7-days"
+																		name="delivery"
+																		type="radio"
+																		value="до семи дней"
+																>
+																<label
+																		class="filter__label"
+																		for="delivery-7-days"
+																>До 7 дней</label>
+															</div>
+														</div>
+													</fieldset>
+													<fieldset class="filter__group">
+														<legend class="filter__legend">Цена</legend>
+														<div class="filter__price">
+															<div class="filter__price-labels">
+																<label for="price-min">от 0 руб.</label>
+																<label for="price-max">до 100000 руб.</label>
+															</div>
+															<div class="filter__range">
+																<input
+																		class="filter__range-input"
+																		id="price-min"
+																		max="100000"
+																		min="0"
+																		name="price-min"
+																		type="range"
+																		value="0"
+																>
+																<input
+																		class="filter__range-input"
+																		id="price-max"
+																		max="100000"
+																		min="0"
+																		name="price-max"
+																		type="range"
+																		value="100000"
+																>
+															</div>
+														</div>
+													</fieldset>
+													<fieldset class="filter__group">
+														<legend class="filter__legend">Цвет</legend>
+														<div class="filter__colors">
+															<div class="filter__option">
+																<input
+																		class="filter__input"
+																		id="color-white"
+																		name="color"
+																		type="checkbox"
+																		value="белый"
+																>
+																<label
+																		class="filter__swatch filter__swatch--white"
+																		for="color-white"
+																>Белый</label>
+															</div>
+															<div class="filter__option">
+																<input
+																		class="filter__input"
+																		id="color-black"
+																		name="color"
+																		type="checkbox"
+																		value="черный"
+																>
+																<label
+																		class="filter__swatch filter__swatch--black"
+																		for="color-black"
+																>Черный</label>
+															</div>
+															<div class="filter__option">
+																<input
+																		class="filter__input"
+																		id="color-gray"
+																		name="color"
+																		type="checkbox"
+																		value="серый"
+																>
+																<label
+																		class="filter__swatch filter__swatch--gray"
+																		for="color-gray"
+																>Серый</label>
+															</div>
+															<div class="filter__option">
+																<input
+																		class="filter__input"
+																		id="color-red"
+																		name="color"
+																		type="checkbox"
+																		value="красный"
+																>
+																<label
+																		class="filter__swatch filter__swatch--red"
+																		for="color-red"
+																>Красный</label>
+															</div>
+															<div class="filter__option">
+																<input
+																		checked
+																		class="filter__input"
+																		id="color-orange"
+																		name="color"
+																		type="checkbox"
+																		value="оранжевый"
+																>
+																<label
+																		class="filter__swatch filter__swatch--orange"
+																		for="color-orange"
+																>Оранжевый</label>
+															</div>
+															<div class="filter__option">
+																<input
+																		checked
+																		class="filter__input"
+																		id="color-yellow"
+																		name="color"
+																		type="checkbox"
+																		value="желтый"
+																>
+																<label
+																		class="filter__swatch filter__swatch--yellow"
+																		for="color-yellow"
+																>Желтый</label>
+															</div>
+															<div class="filter__option">
+																<input
+																		class="filter__input"
+																		id="color-green"
+																		name="color"
+																		type="checkbox"
+																		value="зеленый"
+																>
+																<label
+																		class="filter__swatch filter__swatch--green"
+																		for="color-green"
+																>Зеленый</label>
+															</div>
+															<div class="filter__option">
+																<input
+																		class="filter__input"
+																		id="color-cyan"
+																		name="color"
+																		type="checkbox"
+																		value="голубой"
+																>
+																<label
+																		class="filter__swatch filter__swatch--cyan"
+																		for="color-cyan"
+																>Голубой</label>
+															</div>
+															<div class="filter__option">
+																<input
+																		class="filter__input"
+																		id="color-blue"
+																		name="color"
+																		type="checkbox"
+																		value="синий"
+																>
+																<label
+																		class="filter__swatch filter__swatch--blue"
+																		for="color-blue"
+																>Синий</label>
+															</div>
+															<div class="filter__option">
+																<input
+																		class="filter__input"
+																		id="color-violet"
+																		name="color"
+																		type="checkbox"
+																		value="фиолетовый"
+																>
+																<label
+																		class="filter__swatch filter__swatch--violet"
+																		for="color-violet"
+																>Фиолетовый</label>
+															</div>
+															<div class="filter__option">
+																<input
+																		class="filter__input"
+																		id="color-pink"
+																		name="color"
+																		type="checkbox"
+																		value="розовый"
+																>
+																<label
+																		class="filter__swatch filter__swatch--pink"
+																		for="color-pink"
+																>Розовый</label>
+															</div>
+														</div>
+													</fieldset>
+												</div>
+												<div class="filter__column">
+													<fieldset class="filter__group">
+														<legend class="filter__legend">Тип комнаты</legend>
+														<div class="filter__options">
+															<div class="filter__option">
+																<input
+																		checked
+																		class="filter__input"
+																		id="room-kitchen"
+																		name="room"
+																		type="checkbox"
+																		value="кухня и столовая"
+																>
+																<label
+																		class="filter__label"
+																		for="room-kitchen"
+																>Кухня и столовая</label>
+															</div>
+															<div class="filter__option">
+																<input
+																		checked
+																		class="filter__input"
+																		id="room-bathroom"
+																		name="room"
+																		type="checkbox"
+																		value="ванная комната"
+																>
+																<label
+																		class="filter__label"
+																		for="room-bathroom"
+																>Ванная комната</label>
+															</div>
+															<div class="filter__option">
+																<input
+																		class="filter__input"
+																		id="room-kids"
+																		name="room"
+																		type="checkbox"
+																		value="детская комната"
+																>
+																<label
+																		class="filter__label"
+																		for="room-kids"
+																>Детская комната</label>
+															</div>
+															<div class="filter__option">
+																<input
+																		class="filter__input"
+																		id="room-office"
+																		name="room"
+																		type="checkbox"
+																		value="домашний офис"
+																>
+																<label
+																		class="filter__label"
+																		for="room-office"
+																>Домашний офис</label>
+															</div>
+															<div class="filter__option">
+																<input
+																		class="filter__input"
+																		id="room-living"
+																		name="room"
+																		type="checkbox"
+																		value="гостиная"
+																>
+																<label
+																		class="filter__label"
+																		for="room-living"
+																>Гостиная</label>
+															</div>
+															<div class="filter__option">
+																<input
+																		class="filter__input"
+																		id="room-hallway"
+																		name="room"
+																		type="checkbox"
+																		value="прихожая"
+																>
+																<label
+																		class="filter__label"
+																		for="room-hallway"
+																>Прихожая</label>
+															</div>
+															<div class="filter__option">
+																<input
+																		class="filter__input"
+																		id="room-bedroom"
+																		name="room"
+																		type="checkbox"
+																		value="спальня"
+																>
+																<label
+																		class="filter__label"
+																		for="room-bedroom"
+																>Спальня</label>
+															</div>
+															<div class="filter__option">
+																<input
+																		class="filter__input"
+																		id="room-wardrobe"
+																		name="room"
+																		type="checkbox"
+																		value="гардероб"
+																>
+																<label
+																		class="filter__label"
+																		for="room-wardrobe"
+																>Гардероб</label>
+															</div>
+															<div class="filter__option">
+																<input
+																		class="filter__input"
+																		id="room-cottage"
+																		name="room"
+																		type="checkbox"
+																		value="дача"
+																>
+																<label
+																		class="filter__label"
+																		for="room-cottage"
+																>Дача</label>
+															</div>
+															<div class="filter__option">
+																<input
+																		class="filter__input"
+																		id="room-lighting"
+																		name="room"
+																		type="checkbox"
+																		value="освещение"
+																>
+																<label
+																		class="filter__label"
+																		for="room-lighting"
+																>Свет</label>
+															</div>
+														</div>
+													</fieldset>
+												</div>
+											</div>
+											<div class="filter__actions">
+												<button
+														class="filter__submit"
+														type="submit"
+												>Применить
+												</button>
+											</div>
+										</div>
+									</form>
 								</div>
 								<div class="select-wrapper">
 									<select class="catalog-nav__select">
