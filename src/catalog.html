@@ -2,6 +2,7 @@
 <html lang="ru">
 	<head>
 		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<link
 				href="style.css"
 				rel="stylesheet"
@@ -23,125 +24,124 @@
 			Каталог
 		</title>
 	</head>
-	<body>
-		<main class="page">
-			<section class="section hero hero--catalog">
+	<body class="page">
+		<main class="page__main">
+			<section class="hero hero--catalog">
 				<div class="container">
-					<div class="section__content">
-						<header class="header">
-							<img
-									alt="logo"
-									class="header__logo"
-									src="./img/logo.svg"
-							>
-							<label>
-								<input
-										class="header__search"
-										placeholder="Поиск"
-										type="text"
-								>
-							</label>
-							<nav class="header__nav">
+					<header class="header">
+						<img
+								alt="Интерьер."
+								class="header__logo"
+								src="./img/logo.svg"
+						>
+						<input
+								aria-label="Поиск"
+							class="header__search"
+								placeholder="Поиск"
+								type="search"
+						>
+						<nav class="header__nav" aria-label="Основное меню">
+							<a
+									class="link link--white"
+									href="catalog.html"
+							>Каталог</a>
+							<div class="cart-preview">
 								<a
 										class="link link--white"
-										href="catalog.html"
-								>Каталог</a>
-								<div class="cart-preview">
-									<a
-											class="link link--white"
-											href="cart.html"
-									>Корзина</a>
-									<section
-											aria-label="Корзина"
-											class="cart-modal"
-									>
-										<div class="cart-modal__container">
-											<div class="cart-item">
-												<div class="cart-item__image-wrapper">
-													<img
-															alt="Стол MENU"
-															class="cart-item__image"
-															src="img/catalog/catalog_item_table_menu.jpg"
-													>
-												</div>
-												<div class="cart-item__info">
-													<h3 class="cart-item__name">Стол MENU</h3>
-													<span class="cart-item__price">34 000 руб.</span>
-													<div class="cart-item__actions">
-														<a class="link link--black link--underlined cart-item__action">Избранное</a>
-														<a class="link link--black link--underlined cart-item__action">Удалить</a>
-													</div>
-												</div>
-												<div class="cart-item__quantity">
-													<span class="cart-item__quantity-value">1</span>
-													<div class="cart-item__quantity-button-container">
-														<button
-																class="cart-item__quantity-button"
-														>
-															+
-														</button>
-														<button
-																class="cart-item__quantity-button"
-														>
-															-
-														</button>
-													</div>
+										href="cart.html"
+								>Корзина</a>
+								<section
+										aria-label="Корзина"
+										class="cart-modal cart-preview__panel"
+								>
+									<div class="cart-modal__container">
+										<div class="cart-item">
+											<div class="cart-item__image-wrapper">
+												<img
+														alt="Стол MENU"
+														class="cart-item__image"
+														src="img/catalog/catalog_item_table_menu.jpg"
+												>
+											</div>
+											<div class="cart-item__info">
+												<h3 class="cart-item__name">Стол MENU</h3>
+												<span class="cart-item__price">34 000 руб.</span>
+												<div class="cart-item__actions">
+													<a class="link link--black link--underlined cart-item__action">Избранное</a>
+													<a class="link link--black link--underlined cart-item__action">Удалить</a>
 												</div>
 											</div>
-											<div class="cart-item">
-												<div class="cart-item__image-wrapper">
-													<img
-															alt="Стол MENU"
-															class="cart-item__image"
-															src="img/catalog/catalog_item_table_menu.jpg"
+											<div class="cart-item__quantity">
+												<span class="cart-item__quantity-value">1</span>
+												<div class="cart-item__quantity-button-container">
+													<button
+															class="cart-item__quantity-button"
 													>
+														+
+													</button>
+													<button
+															class="cart-item__quantity-button"
+													>
+														-
+													</button>
 												</div>
-												<div class="cart-item__info">
-													<h3 class="cart-item__name">Стол MENU</h3>
-													<span class="cart-item__price">34 000 руб.</span>
-													<div class="cart-item__actions">
-														<a class="link link--black link--underlined cart-item__action">Избранное</a>
-														<a class="link link--black link--underlined cart-item__action">Удалить</a>
-													</div>
-												</div>
-												<div class="cart-item__quantity">
-													<span class="cart-item__quantity-value">1</span>
-													<div class="cart-item__quantity-button-container">
-														<button
-																class="cart-item__quantity-button"
-														>
-															+
-														</button>
-														<button
-																class="cart-item__quantity-button"
-														>
-															-
-														</button>
-													</div>
-												</div>
-											</div>
-											<div class="cart-total">
-												<div class="cart-total__info">
-													<span class="cart-total__label">Итого:</span>
-													<span class="cart-total__price">68 000 руб.</span>
-												</div>
-												<a class="cart-total__button">Оформить заказ</a>
 											</div>
 										</div>
-									</section>
-								</div>
-							</nav>
-						</header>
+										<div class="cart-item">
+											<div class="cart-item__image-wrapper">
+												<img
+														alt="Стол MENU"
+														class="cart-item__image"
+														src="img/catalog/catalog_item_table_menu.jpg"
+												>
+											</div>
+											<div class="cart-item__info">
+												<h3 class="cart-item__name">Стол MENU</h3>
+												<span class="cart-item__price">34 000 руб.</span>
+												<div class="cart-item__actions">
+													<a class="link link--black link--underlined cart-item__action">Избранное</a>
+													<a class="link link--black link--underlined cart-item__action">Удалить</a>
+												</div>
+											</div>
+											<div class="cart-item__quantity">
+												<span class="cart-item__quantity-value">1</span>
+												<div class="cart-item__quantity-button-container">
+													<button
+															class="cart-item__quantity-button"
+													>
+														+
+													</button>
+													<button
+															class="cart-item__quantity-button"
+													>
+														-
+													</button>
+												</div>
+											</div>
+										</div>
+										<div class="cart-total">
+											<div class="cart-total__info">
+												<span class="cart-total__label">Итого:</span>
+												<span class="cart-total__price">68 000 руб.</span>
+											</div>
+											<a class="cart-total__button" href="cart.html">Оформить заказ</a>
+										</div>
+									</div>
+								</section>
+							</div>
+						</nav>
+					</header>
+					<div class="hero__content">
 						<h1 class="hero__title">Каталог</h1>
 					</div>
 				</div>
 			</section>
 
-			<section class="section">
+			<section aria-label="Товары">
 				<div class="container">
 					<div class="block">
-						<nav class="catalog-nav">
-							<div class="catalog-nav__breadcrumbs">
+						<div class="catalog-nav">
+							<nav class="catalog-nav__breadcrumbs" aria-label="Путь к странице">
 								<a
 										class="link link--black"
 										href="index.html"
@@ -152,19 +152,14 @@
 								<a
 										class="link link--black"
 										href="catalog.html"
+										aria-current="page"
 								>
 									Каталог товаров
 								</a>
-							</div>
+							</nav>
 							<div class="catalog-nav__filters">
-								<div class="select-wrapper">
-									<select class="catalog-nav__select">
-										<option>Фильтрация</option>
-										<option>Все товары</option>
-										<option>Новинки</option>
-										<option>Скидки</option>
-										<option>В наличии</option>
-									</select>
+								<details class="catalog-nav__filter">
+									<summary class="catalog-nav__control">Фильтрация</summary>
 									<form
 											class="filter"
 											method="get"
@@ -185,9 +180,9 @@
 																		value="неважно"
 																>
 																<label
-																		class="filter__label"
-																		for="delivery-any"
-																>Неважно</label>
+																			class="filter__label"
+																			for="delivery-any"
+																	>Неважно</label>
 															</div>
 															<div class="filter__option">
 																<input
@@ -198,9 +193,9 @@
 																		value="сегодня"
 																>
 																<label
-																		class="filter__label"
-																		for="delivery-today"
-																>Сегодня</label>
+																			class="filter__label"
+																			for="delivery-today"
+																	>Сегодня</label>
 															</div>
 															<div class="filter__option">
 																<input
@@ -211,9 +206,9 @@
 																		value="завтра"
 																>
 																<label
-																		class="filter__label"
-																		for="delivery-tomorrow"
-																>Завтра</label>
+																			class="filter__label"
+																			for="delivery-tomorrow"
+																	>Завтра</label>
 															</div>
 															<div class="filter__option">
 																<input
@@ -224,9 +219,9 @@
 																		value="до трех дней"
 																>
 																<label
-																		class="filter__label"
-																		for="delivery-3-days"
-																>До 3 дней</label>
+																			class="filter__label"
+																			for="delivery-3-days"
+																	>До 3 дней</label>
 															</div>
 															<div class="filter__option">
 																<input
@@ -237,9 +232,9 @@
 																		value="до семи дней"
 																>
 																<label
-																		class="filter__label"
-																		for="delivery-7-days"
-																>До 7 дней</label>
+																			class="filter__label"
+																			for="delivery-7-days"
+																	>До 7 дней</label>
 															</div>
 														</div>
 													</fieldset>
@@ -284,9 +279,9 @@
 																		value="белый"
 																>
 																<label
-																		class="filter__swatch filter__swatch--white"
-																		for="color-white"
-																>Белый</label>
+																			class="filter__swatch filter__swatch--white"
+																			for="color-white"
+																	>Белый</label>
 															</div>
 															<div class="filter__option">
 																<input
@@ -297,9 +292,9 @@
 																		value="черный"
 																>
 																<label
-																		class="filter__swatch filter__swatch--black"
-																		for="color-black"
-																>Черный</label>
+																			class="filter__swatch filter__swatch--black"
+																			for="color-black"
+																	>Черный</label>
 															</div>
 															<div class="filter__option">
 																<input
@@ -310,9 +305,9 @@
 																		value="серый"
 																>
 																<label
-																		class="filter__swatch filter__swatch--gray"
-																		for="color-gray"
-																>Серый</label>
+																			class="filter__swatch filter__swatch--gray"
+																			for="color-gray"
+																	>Серый</label>
 															</div>
 															<div class="filter__option">
 																<input
@@ -323,9 +318,9 @@
 																		value="красный"
 																>
 																<label
-																		class="filter__swatch filter__swatch--red"
-																		for="color-red"
-																>Красный</label>
+																			class="filter__swatch filter__swatch--red"
+																			for="color-red"
+																	>Красный</label>
 															</div>
 															<div class="filter__option">
 																<input
@@ -337,9 +332,9 @@
 																		value="оранжевый"
 																>
 																<label
-																		class="filter__swatch filter__swatch--orange"
-																		for="color-orange"
-																>Оранжевый</label>
+																			class="filter__swatch filter__swatch--orange"
+																			for="color-orange"
+																	>Оранжевый</label>
 															</div>
 															<div class="filter__option">
 																<input
@@ -351,9 +346,9 @@
 																		value="желтый"
 																>
 																<label
-																		class="filter__swatch filter__swatch--yellow"
-																		for="color-yellow"
-																>Желтый</label>
+																			class="filter__swatch filter__swatch--yellow"
+																			for="color-yellow"
+																	>Желтый</label>
 															</div>
 															<div class="filter__option">
 																<input
@@ -364,9 +359,9 @@
 																		value="зеленый"
 																>
 																<label
-																		class="filter__swatch filter__swatch--green"
-																		for="color-green"
-																>Зеленый</label>
+																			class="filter__swatch filter__swatch--green"
+																			for="color-green"
+																	>Зеленый</label>
 															</div>
 															<div class="filter__option">
 																<input
@@ -377,9 +372,9 @@
 																		value="голубой"
 																>
 																<label
-																		class="filter__swatch filter__swatch--cyan"
-																		for="color-cyan"
-																>Голубой</label>
+																			class="filter__swatch filter__swatch--cyan"
+																			for="color-cyan"
+																	>Голубой</label>
 															</div>
 															<div class="filter__option">
 																<input
@@ -390,9 +385,9 @@
 																		value="синий"
 																>
 																<label
-																		class="filter__swatch filter__swatch--blue"
-																		for="color-blue"
-																>Синий</label>
+																			class="filter__swatch filter__swatch--blue"
+																			for="color-blue"
+																	>Синий</label>
 															</div>
 															<div class="filter__option">
 																<input
@@ -403,9 +398,9 @@
 																		value="фиолетовый"
 																>
 																<label
-																		class="filter__swatch filter__swatch--violet"
-																		for="color-violet"
-																>Фиолетовый</label>
+																			class="filter__swatch filter__swatch--violet"
+																			for="color-violet"
+																	>Фиолетовый</label>
 															</div>
 															<div class="filter__option">
 																<input
@@ -416,9 +411,9 @@
 																		value="розовый"
 																>
 																<label
-																		class="filter__swatch filter__swatch--pink"
-																		for="color-pink"
-																>Розовый</label>
+																			class="filter__swatch filter__swatch--pink"
+																			for="color-pink"
+																	>Розовый</label>
 															</div>
 														</div>
 													</fieldset>
@@ -437,9 +432,9 @@
 																		value="кухня и столовая"
 																>
 																<label
-																		class="filter__label"
-																		for="room-kitchen"
-																>Кухня и столовая</label>
+																			class="filter__label"
+																			for="room-kitchen"
+																	>Кухня и столовая</label>
 															</div>
 															<div class="filter__option">
 																<input
@@ -451,9 +446,9 @@
 																		value="ванная комната"
 																>
 																<label
-																		class="filter__label"
-																		for="room-bathroom"
-																>Ванная комната</label>
+																			class="filter__label"
+																			for="room-bathroom"
+																	>Ванная комната</label>
 															</div>
 															<div class="filter__option">
 																<input
@@ -464,9 +459,9 @@
 																		value="детская комната"
 																>
 																<label
-																		class="filter__label"
-																		for="room-kids"
-																>Детская комната</label>
+																			class="filter__label"
+																			for="room-kids"
+																	>Детская комната</label>
 															</div>
 															<div class="filter__option">
 																<input
@@ -477,9 +472,9 @@
 																		value="домашний офис"
 																>
 																<label
-																		class="filter__label"
-																		for="room-office"
-																>Домашний офис</label>
+																			class="filter__label"
+																			for="room-office"
+																	>Домашний офис</label>
 															</div>
 															<div class="filter__option">
 																<input
@@ -490,9 +485,9 @@
 																		value="гостиная"
 																>
 																<label
-																		class="filter__label"
-																		for="room-living"
-																>Гостиная</label>
+																			class="filter__label"
+																			for="room-living"
+																	>Гостиная</label>
 															</div>
 															<div class="filter__option">
 																<input
@@ -503,9 +498,9 @@
 																		value="прихожая"
 																>
 																<label
-																		class="filter__label"
-																		for="room-hallway"
-																>Прихожая</label>
+																			class="filter__label"
+																			for="room-hallway"
+																	>Прихожая</label>
 															</div>
 															<div class="filter__option">
 																<input
@@ -516,9 +511,9 @@
 																		value="спальня"
 																>
 																<label
-																		class="filter__label"
-																		for="room-bedroom"
-																>Спальня</label>
+																			class="filter__label"
+																			for="room-bedroom"
+																	>Спальня</label>
 															</div>
 															<div class="filter__option">
 																<input
@@ -529,9 +524,9 @@
 																		value="гардероб"
 																>
 																<label
-																		class="filter__label"
-																		for="room-wardrobe"
-																>Гардероб</label>
+																			class="filter__label"
+																			for="room-wardrobe"
+																	>Гардероб</label>
 															</div>
 															<div class="filter__option">
 																<input
@@ -542,9 +537,9 @@
 																		value="дача"
 																>
 																<label
-																		class="filter__label"
-																		for="room-cottage"
-																>Дача</label>
+																			class="filter__label"
+																			for="room-cottage"
+																	>Дача</label>
 															</div>
 															<div class="filter__option">
 																<input
@@ -555,9 +550,9 @@
 																		value="освещение"
 																>
 																<label
-																		class="filter__label"
-																		for="room-lighting"
-																>Свет</label>
+																			class="filter__label"
+																			for="room-lighting"
+																	>Свет</label>
 															</div>
 														</div>
 													</fieldset>
@@ -572,18 +567,16 @@
 											</div>
 										</div>
 									</form>
-								</div>
-								<div class="select-wrapper">
-									<select class="catalog-nav__select">
-										<option>По популярности</option>
-										<option>По цене (возр.)</option>
-										<option>По цене (убыв.)</option>
-										<option>По новизне</option>
-									</select>
-								</div>
+								</details>
+								<select class="catalog-nav__control catalog-nav__control--sort" aria-label="Сортировка">
+									<option>По популярности</option>
+									<option>По цене (возр.)</option>
+									<option>По цене (убыв.)</option>
+									<option>По новизне</option>
+								</select>
 							</div>
-						</nav>
-						<div class="grid grid--catalog">
+						</div>
+						<div class="product-grid">
 							<article class="product-card">
 								<div class="product-card__image-wrapper">
 									<img
@@ -592,11 +585,11 @@
 											src="img/catalog/catalog_item_bed_tatran.jpg"
 									>
 									<div class="product-card__actions">
-										<button class="product-card__action-btn"></button>
-										<button class="product-card__action-btn"></button>
+										<button class="product-card__action product-card__action--cart" type="button" aria-label="В корзину"></button>
+										<button class="product-card__action product-card__action--favorite" type="button" aria-label="В избранное"></button>
 									</div>
 								</div>
-								<h4 class="product-card__name">Кровать TATRAN</h4>
+								<h2 class="product-card__name">Кровать TATRAN</h2>
 								<p class="product-card__description">
 									Основание из полированной нержавеющей стали придает оригинальный парящий эффект.
 								</p>
@@ -612,11 +605,11 @@
 											src="img/catalog/catalog_item_armchair_vilora.jpg"
 									>
 									<div class="product-card__actions">
-										<button class="product-card__action-btn"></button>
-										<button class="product-card__action-btn"></button>
+										<button class="product-card__action product-card__action--cart" type="button" aria-label="В корзину"></button>
+										<button class="product-card__action product-card__action--favorite" type="button" aria-label="В избранное"></button>
 									</div>
 								</div>
-								<h4 class="product-card__name">Кресло VILORA</h4>
+								<h2 class="product-card__name">Кресло VILORA</h2>
 								<p class="product-card__description">
 									Мягкое и уютное, аккуратное и стильное. Упругие подушки сиденья и приятная на ощупь
 									ткань.
@@ -633,11 +626,11 @@
 											src="img/catalog/catalog_item_table_menu.jpg"
 									>
 									<div class="product-card__actions">
-										<button class="product-card__action-btn"></button>
-										<button class="product-card__action-btn"></button>
+										<button class="product-card__action product-card__action--cart" type="button" aria-label="В корзину"></button>
+										<button class="product-card__action product-card__action--favorite" type="button" aria-label="В избранное"></button>
 									</div>
 								</div>
-								<h4 class="product-card__name">Стол MENU</h4>
+								<h2 class="product-card__name">Стол MENU</h2>
 								<p class="product-card__description">
 									Для того чтобы трапезничать было приятно, необходим правильный обеденный стол.
 								</p>
@@ -653,11 +646,11 @@
 											src="img/catalog/catalog_item_armchair_askesta.jpg"
 									>
 									<div class="product-card__actions">
-										<button class="product-card__action-btn"></button>
-										<button class="product-card__action-btn"></button>
+										<button class="product-card__action product-card__action--cart" type="button" aria-label="В корзину"></button>
+										<button class="product-card__action product-card__action--favorite" type="button" aria-label="В избранное"></button>
 									</div>
 								</div>
-								<h4 class="product-card__name">Кресло ASKESTA</h4>
+								<h2 class="product-card__name">Кресло ASKESTA</h2>
 								<p class="product-card__description">
 									Высокоэластичный пенополиуретан в «начинке» кресла надежен и долговечен
 								</p>
@@ -673,11 +666,11 @@
 											src="img/catalog/catalog_item_table_norman.jpg"
 									>
 									<div class="product-card__actions">
-										<button class="product-card__action-btn"></button>
-										<button class="product-card__action-btn"></button>
+										<button class="product-card__action product-card__action--cart" type="button" aria-label="В корзину"></button>
+										<button class="product-card__action product-card__action--favorite" type="button" aria-label="В избранное"></button>
 									</div>
 								</div>
-								<h4 class="product-card__name">Стол NORMAN</h4>
+								<h2 class="product-card__name">Стол NORMAN</h2>
 								<p class="product-card__description">
 									Прекрасно переносит солнечные лучи, перепады влажности и любые осадки
 								</p>
@@ -693,11 +686,11 @@
 											src="img/catalog/catalog_item_sofa_nastan.jpg"
 									>
 									<div class="product-card__actions">
-										<button class="product-card__action-btn"></button>
-										<button class="product-card__action-btn"></button>
+										<button class="product-card__action product-card__action--cart" type="button" aria-label="В корзину"></button>
+										<button class="product-card__action product-card__action--favorite" type="button" aria-label="В избранное"></button>
 									</div>
 								</div>
-								<h4 class="product-card__name">Диван NASTAN</h4>
+								<h2 class="product-card__name">Диван NASTAN</h2>
 								<p class="product-card__description">
 									Модель отличается простотой линий и форм, отсутствием броского декора.
 								</p>
@@ -713,11 +706,11 @@
 											src="img/catalog/catalog_item_bed_tatran.jpg"
 									>
 									<div class="product-card__actions">
-										<button class="product-card__action-btn"></button>
-										<button class="product-card__action-btn"></button>
+										<button class="product-card__action product-card__action--cart" type="button" aria-label="В корзину"></button>
+										<button class="product-card__action product-card__action--favorite" type="button" aria-label="В избранное"></button>
 									</div>
 								</div>
-								<h4 class="product-card__name">Кровать TATRAN</h4>
+								<h2 class="product-card__name">Кровать TATRAN</h2>
 								<p class="product-card__description">
 									Основание из полированной нержавеющей стали придает оригинальный парящий эффект.
 								</p>
@@ -733,11 +726,11 @@
 											src="img/catalog/catalog_item_armchair_vilora.jpg"
 									>
 									<div class="product-card__actions">
-										<button class="product-card__action-btn"></button>
-										<button class="product-card__action-btn"></button>
+										<button class="product-card__action product-card__action--cart" type="button" aria-label="В корзину"></button>
+										<button class="product-card__action product-card__action--favorite" type="button" aria-label="В избранное"></button>
 									</div>
 								</div>
-								<h4 class="product-card__name">Кресло VILORA</h4>
+								<h2 class="product-card__name">Кресло VILORA</h2>
 								<p class="product-card__description">
 									Мягкое и уютное, аккуратное и стильное. Упругие подушки сиденья и приятная на ощупь
 									ткань.
@@ -754,11 +747,11 @@
 											src="img/catalog/catalog_item_table_menu.jpg"
 									>
 									<div class="product-card__actions">
-										<button class="product-card__action-btn"></button>
-										<button class="product-card__action-btn"></button>
+										<button class="product-card__action product-card__action--cart" type="button" aria-label="В корзину"></button>
+										<button class="product-card__action product-card__action--favorite" type="button" aria-label="В избранное"></button>
 									</div>
 								</div>
-								<h4 class="product-card__name">Стол MENU</h4>
+								<h2 class="product-card__name">Стол MENU</h2>
 								<p class="product-card__description">
 									Для того чтобы трапезничать было приятно, необходим правильный обеденный стол.
 								</p>
@@ -774,11 +767,11 @@
 											src="img/catalog/catalog_item_armchair_askesta.jpg"
 									>
 									<div class="product-card__actions">
-										<button class="product-card__action-btn"></button>
-										<button class="product-card__action-btn"></button>
+										<button class="product-card__action product-card__action--cart" type="button" aria-label="В корзину"></button>
+										<button class="product-card__action product-card__action--favorite" type="button" aria-label="В избранное"></button>
 									</div>
 								</div>
-								<h4 class="product-card__name">Кресло ASKESTA</h4>
+								<h2 class="product-card__name">Кресло ASKESTA</h2>
 								<p class="product-card__description">
 									Высокоэластичный пенополиуретан в «начинке» кресла надежен и долговечен
 								</p>
@@ -794,11 +787,11 @@
 											src="img/catalog/catalog_item_table_norman.jpg"
 									>
 									<div class="product-card__actions">
-										<button class="product-card__action-btn"></button>
-										<button class="product-card__action-btn"></button>
+										<button class="product-card__action product-card__action--cart" type="button" aria-label="В корзину"></button>
+										<button class="product-card__action product-card__action--favorite" type="button" aria-label="В избранное"></button>
 									</div>
 								</div>
-								<h4 class="product-card__name">Стол NORMAN</h4>
+								<h2 class="product-card__name">Стол NORMAN</h2>
 								<p class="product-card__description">
 									Прекрасно переносит солнечные лучи, перепады влажности и любые осадки
 								</p>
@@ -814,11 +807,11 @@
 											src="img/catalog/catalog_item_sofa_nastan.jpg"
 									>
 									<div class="product-card__actions">
-										<button class="product-card__action-btn"></button>
-										<button class="product-card__action-btn"></button>
+										<button class="product-card__action product-card__action--cart" type="button" aria-label="В корзину"></button>
+										<button class="product-card__action product-card__action--favorite" type="button" aria-label="В избранное"></button>
 									</div>
 								</div>
-								<h4 class="product-card__name">Диван NASTAN</h4>
+								<h2 class="product-card__name">Диван NASTAN</h2>
 								<p class="product-card__description">
 									Модель отличается простотой линий и форм, отсутствием броского декора.
 								</p>
@@ -828,83 +821,85 @@
 							</article>
 						</div>
 						<a
-								class="link link--black link--underlined"
+								class="link link--black link--underlined block__link"
 								href="#"
 						>Показать ещё</a>
 					</div>
 				</div>
 			</section>
-
-			<footer class="footer">
-				<div class="container">
-					<div class="footer__content">
-						<div>
-							<img
-									alt="logo"
-									src="./img/logo-dark.svg"
-							>
-						</div>
-						<nav class="footer__menu">
-							<h2 class="footer__menu-title">Меню</h2>
-							<a
-									class="footer__menu-link"
-									href="#"
-							>Главная</a>
-							<a
-									class="footer__menu-link"
-									href="catalog.html"
-							>Каталог</a>
-							<a
-									class="footer__menu-link"
-									href="cart.html"
-							>Корзина</a>
-						</nav>
-						<nav class="footer__menu">
-							<h2 class="footer__menu-title">Контакты</h2>
-							<a
-									class="footer__menu-link"
-									href="tel:+79088008080"
-							>+7 908 800 80 80</a>
-							<a
-									class="footer__menu-link"
-									href="mailto:help@interier.com"
-							>help@interier.com</a>
-							<div class="social">
-								<img
-										alt="VK"
-										class="social__icon"
-										src="./img/vk.svg"
-								>
-								<img
-										alt="Telegram"
-										class="social__icon"
-										src="./img/telegram.svg"
-								>
-								<img
-										alt="Dzen"
-										class="social__icon"
-										src="./img/dzen.svg"
-								>
-							</div>
-						</nav>
-						<div class="subscribe">
-							<label
-									class="subscribe__label"
-									for="subscribe"
-							>
-								Получайте наши новости и обновления
-							</label>
-							<input
-									class="subscribe__input"
-									id="subscribe"
-									placeholder="Ваш e-mail"
-									type="email"
-							>
-							<a class="subscribe__button">Подписаться</a>
-						</div>
-					</div>
-				</div>
-			</footer>
 		</main>
+
+		<footer class="footer">
+			<div class="container">
+				<div class="footer__content">
+					<div class="footer__brand">
+						<img
+								alt="Интерьер."
+								src="./img/logo-dark.svg"
+						>
+					</div>
+					<nav class="footer__menu">
+						<h2 class="footer__menu-title">Меню</h2>
+						<a
+								class="footer__menu-link"
+								href="index.html"
+						>Главная</a>
+						<a
+								class="footer__menu-link"
+								href="catalog.html"
+						>Каталог</a>
+						<a
+								class="footer__menu-link"
+								href="cart.html"
+						>Корзина</a>
+					</nav>
+					<nav class="footer__menu">
+						<h2 class="footer__menu-title">Контакты</h2>
+						<a
+								class="footer__menu-link"
+								href="tel:+79088008080"
+						>+7 908 800 80 80</a>
+						<a
+								class="footer__menu-link"
+								href="mailto:help@interier.com"
+						>help@interier.com</a>
+						<div class="social">
+							<img
+									alt="VK"
+									class="social__icon"
+									src="./img/vk.svg"
+							>
+							<img
+									alt="Telegram"
+									class="social__icon"
+									src="./img/telegram.svg"
+							>
+							<img
+									alt="Dzen"
+									class="social__icon"
+									src="./img/dzen.svg"
+							>
+						</div>
+					</nav>
+					<form class="subscribe footer__subscription">
+						<label
+								class="subscribe__label"
+								for="subscribe"
+						>
+							Получайте наши новости и обновления
+						</label>
+						<input
+								class="subscribe__input"
+								id="subscribe"
+							name="email"
+							required
+								placeholder="Ваш e-mail"
+								type="email"
+						>
+						<button class="subscribe__button" type="submit">Подписаться</button>
+					</form>
+				</div>
+			</div>
+		</footer>
 	</body>
 </html>

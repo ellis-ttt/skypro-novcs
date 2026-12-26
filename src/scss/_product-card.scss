@@ -2,19 +2,14 @@
 @use "mixins" as *;
 
 .product-card {
-	@include flex-col($space-unit * 1.25);
+	@include flex-col;
 
 	&__image-wrapper {
 		position        : relative;
 		overflow        : hidden;
 		height          : 250px;
-		animation       : gradient-scroll 2s linear infinite;
-		background      : linear-gradient($color-gray, $color-white, $color-gray);
-		background-size : 100% 200%;
-
-		&:hover .product-card__actions {
-			opacity : 1;
-		}
+		background      : $color-gray-light;
+		margin-bottom   : 10px;
 	}
 
 	&__image {
@@ -24,11 +19,15 @@
 	&__name {
 		font-size   : $font-size-xl;
 		font-weight : $font-weight-medium;
+		line-height : 29px;
+		margin-bottom : $spacing-xs;
 	}
 
 	&__description {
 		font-size : $font-size-sm;
-		color     : $color-gray;
+		color     : $color-gray-dark;
+		line-height : 17px;
+		margin-bottom : $spacing-sm;
 	}
 
 	&__prices {
@@ -39,6 +38,8 @@
 	&__price {
 		font-size   : $font-size-xl;
 		font-weight : $font-weight-medium;
+
+		line-height : 29px;
 
 		&--old {
 			text-decoration : line-through;
@@ -56,25 +57,32 @@
 		transition : opacity 0.2s ease;
 	}
 
-	&__action-btn {
-		@include button-reset;
-		@include square($space-unit * 4);
-		background-color : $color-white;
-		border-radius    : $spacing-xs;
-		cursor           : pointer;
-		transition       : background-color 0.2s ease;
+	&__image-wrapper:hover &__actions,
+	&__actions:focus-within {
+		opacity: 1;
+	}
 
-		&:hover {
-			background-color : $color-gray-light;
+	&__action {
+		@include square(24px);
+		border: 0;
+		border-radius: 4px;
+		background: rgba(0, 0, 0, 0.4);
+		color: $color-white;
+		cursor: pointer;
+
+		&--cart::before {
+			content: "";
+			display: inline-block;
+			width: 11px;
+			height: 8px;
+			border: 1px solid currentColor;
+			border-radius: 2px;
+			box-shadow: 0 -3px 0 -1px currentColor;
 		}
-	}
-}
 
-@keyframes gradient-scroll {
-	from {
-		background-position-y : 0;
-	}
-	to {
-		background-position-y : 200%;
+		&--favorite::before {
+			content: "♡";
+			font-size: 20px;
+		}
 	}
 }

@@ -2,58 +2,61 @@
 @use "mixins" as *;
 
 .hero {
-	@include flex-col($spacing-md);
-	padding         : $spacing-md 0 $spacing-2xl;
-	background-size : cover;
+	height: 400px;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
 
 	&--main {
-		height              : 735px;
-		background-image    : url("#{$img-path}hero-main.jpg");
-		background-repeat   : no-repeat;
-		background-position : center 25%;
+		height: 735px;
+		background-image: url("#{$img-path}hero-main.jpg");
 	}
 
 	&--catalog {
-		height            : 400px;
-		background-image  : url("#{$img-path}hero-catalog.jpg");
-		background-repeat : no-repeat;
+		background-image: url("#{$img-path}hero-catalog.jpg");
 	}
 
 	&--cart {
-		height              : 400px;
-		padding             : 0;
-		background-image    : url("#{$img-path}hero-cart.jpg");
-		background-repeat   : no-repeat;
-		background-position : center 50%;
+		background-image: url("#{$img-path}hero-cart.jpg");
+	}
 
-		.container {
-			display        : flex;
-			flex-direction : column;
-			flex-grow      : 1;
-		}
+	&__content {
+		@include flex-col($spacing-md);
+		margin-top: 127px;
 
-		.section__content {
-			flex-grow : 1;
-			gap       : 0;
-		}
-
-		.hero__title {
-			margin-block : auto;
+		&--main {
+			margin-top: 63px;
 		}
 	}
 
 	&__title {
-		font-size   : calc($font-size-3xl + #{$space-unit * 2});
-		font-weight : $font-weight-semibold;
-		line-height : 1.1;
-		max-width   : 765px;
-		color       : $color-white;
+		font-size: 64px;
+		font-weight: $font-weight-semibold;
+		line-height: 70px;
+		color: $color-white;
 	}
 
 	&__subtitle {
-		font-size   : $font-size-xl;
-		font-weight : $font-weight-regular;
-		line-height : $line-height-tight;
-		color       : $color-white;
+		font-size: $font-size-xl;
+		line-height: 29px;
+		color: $color-white;
+	}
+}
+
+@media (max-width: 640px) {
+	.hero {
+		&__title {
+			font-size: 48px;
+			line-height: 1.1;
+		}
+
+		&__content {
+			align-items: center;
+			text-align: center;
+		}
+
+		&__subtitle {
+			font-size: $font-size-base;
+		}
 	}
 }

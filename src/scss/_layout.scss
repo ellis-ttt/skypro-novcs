@@ -2,20 +2,23 @@
 @use "mixins" as *;
 
 .container {
-	width   : 100%;
-	padding : 0 calc(50% - $container-max);
+	width: calc(100% - 48px);
+	max-width: 1200px;
+	margin-inline: auto;
 }
 
-.page {
+.page,
+.page__main {
 	@include flex-col($spacing-2xl);
 }
 
-.section {
-	@include flex-col;
-	align-items : center;
+@media (max-width: 640px) {
+	.container {
+		width: calc(100% - 32px);
+	}
 
-	&__content {
-		@include flex-col($spacing-2xl);
-		width : 100%;
+	.page,
+	.page__main {
+		gap: $spacing-lg;
 	}
 }

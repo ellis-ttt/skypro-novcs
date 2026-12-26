@@ -4,7 +4,8 @@
 .cart-preview {
 	position : relative;
 
-	&:hover .cart-modal {
+	&:hover &__panel,
+	&:focus-within &__panel {
 		display : block;
 	}
 }
@@ -15,7 +16,9 @@
 	top        : 100%;
 	right      : 0;
 	overflow-y : auto;
-	width      : $container-max;
+	width      : min(600px, calc(100vw - 32px));
+	z-index    : 2;
+	color      : $color-black;
 	max-height : 80vh;
 	padding    : $spacing-lg;
 	background : $color-white;

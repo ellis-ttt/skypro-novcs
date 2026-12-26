@@ -1,66 +1,56 @@
 @use "variables" as *;
-@use "mixins" as *;
 
 .catalog-nav {
-	display         : flex;
-	flex-flow       : row nowrap;
-	justify-content : space-between;
-	margin-bottom   : $spacing-xl;
-	gap             : $spacing-md;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: $spacing-md;
 
-	&__breadcrumbs {
-		display     : flex;
-		align-items : center;
-		gap         : $spacing-xs;
-	}
-
+	&__breadcrumbs,
 	&__filters {
-		display : flex;
-		gap     : $spacing-md;
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 10px;
 	}
 
-	&__select {
-		@include button-reset;
-		font-size        : $font-size-base;
-		font-weight      : $font-weight-medium;
-		position         : relative;
-		min-width        : 200px;
-		padding          : $spacing-sm ($spacing-xl + $spacing-sm) $spacing-sm $spacing-md;
-		cursor           : pointer;
-		border           : 1px solid $color-gray;
-		border-radius    : $border-radius-md;
-		background-color : $color-white;
-		appearance       : none;
+	&__filter {
+		position: relative;
+	}
 
-		&:hover {
-			border-color : $color-gray-dark;
-		}
+	&__control {
+		display: flex;
+		align-items: center;
+		width: 182px;
+		height: 41px;
+		padding: 0 36px 0 22px;
+		font: inherit;
+		font-weight: $font-weight-medium;
+		color: inherit;
+		cursor: pointer;
+		appearance: none;
+		border: 1px solid $color-gray;
+		border-radius: $border-radius-lg;
+		background: $color-white url("#{$img-path}dropdown-arrow.svg") no-repeat right 20px center;
 
-		&:focus {
-			border-color : $color-black;
-			outline      : none;
-		}
-
-		option {
-			font-weight : $font-weight-regular;
-			padding     : $spacing-sm;
+		&--sort {
+			width: 227px;
+			font-weight: $font-weight-regular;
 		}
 	}
 }
 
-.select-wrapper {
-	position : relative;
+@media (max-width: 768px) {
+	.catalog-nav {
+		align-items: flex-start;
+		flex-direction: column;
 
-	&::after {
-		position            : absolute;
-		top                 : 50%;
-		right               : $spacing-md;
-		@include square($space-unit * 1.5);
-		content          : "";
-		transform           : translateY(-50%);
-		pointer-events      : none;
-		background-image : url("#{$img-path}dropdown-arrow.svg");
-		background-repeat   : no-repeat;
-		background-position : center;
+		&__filter {
+			position: static;
+		}
+
+		&__filters {
+			position: relative;
+		}
 	}
 }

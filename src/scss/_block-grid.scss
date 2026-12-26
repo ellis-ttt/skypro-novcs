@@ -5,18 +5,38 @@
 	@include flex-col($spacing-lg);
 
 	&__title {
-		font-size   : $font-size-3xl;
-		font-weight : $font-weight-semibold;
+		font-size: $font-size-3xl;
+		font-weight: $font-weight-semibold;
+		line-height: 59px;
+	}
+
+	&__link {
+		align-self: flex-start;
 	}
 }
 
-.grid {
-	display   : flex;
-	flex-wrap : wrap;
-	gap       : $spacing-xl $spacing-lg;
+.product-grid {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	grid-auto-rows: minmax(385px, auto);
+	gap: $spacing-xl $spacing-lg;
+}
 
-	&--catalog .product-card {
-		flex      : 1 1 calc(33.333% - ($space-unit * 2.75));
-		min-width : 0;
+@media (max-width: 1024px) {
+	.product-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 640px) {
+	.block__title {
+		font-size: $font-size-xl;
+		line-height: 1.2;
+	}
+
+	.product-grid {
+		grid-template-columns: 1fr;
+		grid-auto-rows: auto;
+		gap: $spacing-lg;
 	}
 }

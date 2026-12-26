@@ -1,29 +1,51 @@
 @use "variables" as *;
 
 .header {
-	display         : flex;
-	justify-content : space-between;
-	padding         : $spacing-md 0;
-	border-bottom   : 1px solid $color-white;
-	place-items     : center;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: $spacing-md;
+	height: 77px;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.8);
+
+	&__logo {
+		display: block;
+		max-width: 100%;
+	}
 
 	&__search {
-		width         : 288px;
-		height        : $space-unit * 5 + 1px;
-		padding       : $spacing-xs $spacing-lg;
-		color         : $color-white;
-		border        : none;
-		border-radius : $border-radius-lg;
-		outline       : 1px solid $color-white;
-		background    : transparent;
+		width: 288px;
+		height: 41px;
+		padding: 0 $spacing-lg;
+		color: $color-white;
+		font: inherit;
+		border: 1px solid $color-white;
+		border-radius: $border-radius-lg;
+		background: transparent;
 
 		&::placeholder {
-			color : $color-white;
+			color: $color-white;
 		}
 	}
 
 	&__nav {
-		display : flex;
-		gap     : $spacing-lg;
+		display: flex;
+		gap: $spacing-lg;
+	}
+}
+
+@media (max-width: 640px) {
+	.header {
+		&__logo {
+			max-width: 44%;
+		}
+
+		&__search {
+			display: none;
+		}
+
+		&__nav {
+			gap: $spacing-sm;
+		}
 	}
 }

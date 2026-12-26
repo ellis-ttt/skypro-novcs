@@ -2,6 +2,7 @@
 <html lang="ru">
 	<head>
 		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<link
 				href="./style.css"
 				rel="stylesheet"
@@ -23,65 +24,64 @@
 			Корзина
 		</title>
 	</head>
-	<body>
-		<main class="page">
-			<section class="section hero hero--cart">
+	<body class="page">
+		<main class="page__main">
+			<section class="hero hero--cart">
 				<div class="container">
-					<div class="section__content">
-						<header class="header">
-							<img
-									alt="logo"
-									class="header__logo"
-									src="./img/logo.svg"
-							>
-							<label>
-								<input
-										class="header__search"
-										placeholder="Поиск"
-										type="text"
-								>
-							</label>
-							<nav class="header__nav">
-								<a
-										class="link link--white"
-										href="catalog.html"
-								>Каталог</a>
-								<a
-										class="link link--white"
-										href="cart.html"
-										id="cart-link"
-								>Корзина</a>
-							</nav>
-						</header>
+					<header class="header">
+						<img
+								alt="Интерьер."
+								class="header__logo"
+								src="./img/logo.svg"
+						>
+						<input
+								aria-label="Поиск"
+							class="header__search"
+								placeholder="Поиск"
+								type="search"
+						>
+						<nav class="header__nav" aria-label="Основное меню">
+							<a
+									class="link link--white"
+									href="catalog.html"
+							>Каталог</a>
+							<a
+									class="link link--white"
+									href="cart.html"
+									aria-current="page"
+							>Корзина</a>
+						</nav>
+					</header>
+					<div class="hero__content">
 						<h1 class="hero__title">Корзина</h1>
 					</div>
 				</div>
 			</section>
 
-			<section class="section">
+			<section aria-label="Товары в корзине">
 				<div class="container">
 					<div class="cart">
 						<div class="cart__columns">
 							<div class="cart__main">
 								<div class="cart__label-container">
-									<h4 class="cart__label">Товар</h4>
-									<h4 class="cart__label cart__label--quantity">К-во</h4>
+									<span class="cart__label">Товар</span>
+									<span class="cart__label cart__label--quantity">К-во</span>
 								</div>
 								<div class="cart__list">
-									<div class="cart-item cart-item--lg">
-										<div class="cart-item__image-wrapper">
+									<div class="cart-item cart__item">
+										<div class="cart-item__image-wrapper cart-item__image-wrapper--large">
 											<img
 													alt="Стол MENU"
 													class="cart-item__image"
 													src="img/catalog/catalog_item_table_menu.jpg"
 											>
 										</div>
-										<div class="cart-item__info">
-											<h3 class="cart-item__name">Стол MENU</h3>
+										<div class="cart-item__info cart-item__info--large">
+											<h2 class="cart-item__name">Стол MENU</h2>
 											<span class="cart-item__description">
 												Для того чтобы трапезничать было приятно, необходим правильный обеденный стол.
 											</span>
-											<span class="cart-item__price">34 000 руб.</span>
+											<span class="cart-item__price cart-item__price--large">34 000 руб.</span>
 											<div class="cart-item__actions">
 												<a class="link link--black link--underlined cart-item__action">Избранные</a>
 												<a class="link link--black link--underlined cart-item__action">Удалить</a>
@@ -95,20 +95,20 @@
 											</div>
 										</div>
 									</div>
-									<div class="cart-item cart-item--lg">
-										<div class="cart-item__image-wrapper">
+									<div class="cart-item cart__item">
+										<div class="cart-item__image-wrapper cart-item__image-wrapper--large">
 											<img
 													alt="Диван Nastan"
 													class="cart-item__image"
 													src="img/catalog/catalog_item_sofa_nastan.jpg"
 											>
 										</div>
-										<div class="cart-item__info">
-											<h3 class="cart-item__name">Диван Nastan</h3>
+										<div class="cart-item__info cart-item__info--large">
+											<h2 class="cart-item__name">Диван NASTAN</h2>
 											<span class="cart-item__description">
-												Модель отличается простотой линий и форм, отсутствием броского декора. 
+												Модель отличается простотой линий и форм, отсутствием броского декора.
 											</span>
-											<span class="cart-item__price">52 000 руб.</span>
+											<span class="cart-item__price cart-item__price--large">80 000 руб.</span>
 											<div class="cart-item__actions">
 												<a class="link link--black link--underlined cart-item__action">Избранные</a>
 												<a class="link link--black link--underlined cart-item__action">Удалить</a>
@@ -128,31 +128,31 @@
 									<a class="cart__action-button" href="catalog.html">Продолжить покупки</a>
 								</div>
 							</div>
-							<aside class="cart__aside">
-								<h3 class="cart__title">Оформление заказа</h3>
-								<form class="cart__form">
-									<input class="cart__input" placeholder="Имя Фамилия" type="text">
-									<input class="cart__input" placeholder="+7 904 000 80 80" type="tel">
-									<input class="cart__input" placeholder="Адрес доставки" type="text">
-								</form>
+							<form class="cart__aside" method="post">
+								<h2 class="cart__title">Оформление заказа</h2>
+								<div class="cart__fields">
+									<input class="cart__input" aria-label="Имя и фамилия" name="name" placeholder="Имя Фамилия" required type="text">
+									<input class="cart__input" aria-label="Телефон" name="telephone" placeholder="+7 904 000 80 80" required type="tel">
+									<input class="cart__input" aria-label="Адрес доставки" name="address" placeholder="Адрес доставки" required type="text">
+								</div>
 								<div class="cart-total">
 									<div class="cart-total__info">
 										<span class="cart-total__label">Итого:</span>
 										<span class="cart-total__price">128 000 руб.</span>
 									</div>
-									<a class="cart__checkout-btn">Оформить заказ</a>
+									<button class="cart__checkout-button" type="submit">Оформить заказ</button>
 								</div>
-							</aside>
+							</form>
 						</div>
 					</div>
 				</div>
 			</section>
 
-			<section class="section">
+			<section>
 				<div class="container">
 					<div class="block">
-						<h1 class="block__title">Специальные предложения</h1>
-						<div class="grid grid--catalog">
+						<h2 class="block__title">Специальные предложения</h2>
+						<div class="product-grid">
 							<article class="product-card">
 								<div class="product-card__image-wrapper">
 									<img
@@ -161,16 +161,17 @@
 											src="img/catalog/catalog_item_bed_tatran.jpg"
 									>
 									<div class="product-card__actions">
-										<button class="product-card__action-btn"></button>
-										<button class="product-card__action-btn"></button>
+										<button class="product-card__action product-card__action--cart" type="button" aria-label="В корзину"></button>
+										<button class="product-card__action product-card__action--favorite" type="button" aria-label="В избранное"></button>
 									</div>
 								</div>
-								<h4 class="product-card__name">Кровать TATRAN</h4>
+								<h3 class="product-card__name">Кровать TATRAN</h3>
 								<p class="product-card__description">
 									Основание из полированной нержавеющей стали придает оригинальный парящий эффект.
 								</p>
 								<div class="product-card__prices">
 									<span class="product-card__price">120 000 руб.</span>
+									<s class="product-card__price product-card__price--old">140 000 руб.</s>
 								</div>
 							</article>
 							<article class="product-card">
@@ -181,17 +182,18 @@
 											src="img/catalog/catalog_item_armchair_vilora.jpg"
 									>
 									<div class="product-card__actions">
-										<button class="product-card__action-btn"></button>
-										<button class="product-card__action-btn"></button>
+										<button class="product-card__action product-card__action--cart" type="button" aria-label="В корзину"></button>
+										<button class="product-card__action product-card__action--favorite" type="button" aria-label="В избранное"></button>
 									</div>
 								</div>
-								<h4 class="product-card__name">Кресло VILORA</h4>
+								<h3 class="product-card__name">Кресло VILORA</h3>
 								<p class="product-card__description">
 									Мягкое и уютное, аккуратное и стильное. Упругие подушки сиденья и приятная на ощупь
 									ткань.
 								</p>
 								<div class="product-card__prices">
 									<span class="product-card__price">21 000 руб.</span>
+									<s class="product-card__price product-card__price--old">28 000 руб.</s>
 								</div>
 							</article>
 							<article class="product-card">
@@ -202,107 +204,110 @@
 											src="img/catalog/catalog_item_table_menu.jpg"
 									>
 									<div class="product-card__actions">
-										<button class="product-card__action-btn"></button>
-										<button class="product-card__action-btn"></button>
+										<button class="product-card__action product-card__action--cart" type="button" aria-label="В корзину"></button>
+										<button class="product-card__action product-card__action--favorite" type="button" aria-label="В избранное"></button>
 									</div>
 								</div>
-								<h4 class="product-card__name">Стол MENU</h4>
+								<h3 class="product-card__name">Стол MENU</h3>
 								<p class="product-card__description">
 									Для того чтобы трапезничать было приятно, необходим правильный обеденный стол.
 								</p>
 								<div class="product-card__prices">
 									<span class="product-card__price">34 000 руб.</span>
+									<s class="product-card__price product-card__price--old">45 000 руб.</s>
 								</div>
 							</article>
 						</div>
 						<a
-								class="link link--black link--underlined"
+								class="link link--black link--underlined block__link"
 								href="catalog.html"
 						>Перейти в каталог</a>
 					</div>
 				</div>
 			</section>
-
-			<footer class="footer">
-				<div class="container">
-					<div class="footer__content">
-						<div>
-							<img
-									alt="logo"
-									src="./img/logo-dark.svg"
-							>
-						</div>
-						<nav class="footer__menu">
-							<h2 class="footer__menu-title">Меню</h2>
-							<a
-									class="footer__menu-link"
-									href="#"
-							>
-								Главная
-							</a>
-							<a
-									class="footer__menu-link"
-									href="catalog.html"
-							>
-								Каталог
-							</a>
-							<a
-									class="footer__menu-link"
-									href="cart.html"
-							>
-								Корзина
-							</a>
-						</nav>
-						<nav class="footer__menu">
-							<h2 class="footer__menu-title">Контакты</h2>
-							<a
-									class="footer__menu-link"
-									href="tel:+79088008080"
-							>
-								+7 908 800 80 80
-							</a>
-							<a
-									class="footer__menu-link"
-									href="mailto:help@interier.com"
-							>
-								help@interier.com
-							</a>
-							<div class="social">
-								<img
-										alt="VK"
-										class="social__icon"
-										src="./img/vk.svg"
-								>
-								<img
-										alt="Telegram"
-										class="social__icon"
-										src="./img/telegram.svg"
-								>
-								<img
-										alt="Dzen"
-										class="social__icon"
-										src="./img/dzen.svg"
-								>
-							</div>
-						</nav>
-						<div class="subscribe">
-							<label
-									class="subscribe__label"
-									for="subscribe"
-							>
-								Получайте наши новости и обновления
-							</label>
-							<input
-									class="subscribe__input"
-									id="subscribe"
-									placeholder="Ваш e-mail"
-									type="email"
-							>
-							<a class="subscribe__button">Подписаться</a>
-						</div>
-					</div>
-				</div>
-			</footer>
 		</main>
+
+		<footer class="footer">
+			<div class="container">
+				<div class="footer__content">
+					<div class="footer__brand">
+						<img
+								alt="Интерьер."
+								src="./img/logo-dark.svg"
+						>
+					</div>
+					<nav class="footer__menu">
+						<h2 class="footer__menu-title">Меню</h2>
+						<a
+								class="footer__menu-link"
+								href="index.html"
+						>
+							Главная
+						</a>
+						<a
+								class="footer__menu-link"
+								href="catalog.html"
+						>
+							Каталог
+						</a>
+						<a
+								class="footer__menu-link"
+								href="cart.html"
+						>
+							Корзина
+						</a>
+					</nav>
+					<nav class="footer__menu">
+						<h2 class="footer__menu-title">Контакты</h2>
+						<a
+								class="footer__menu-link"
+								href="tel:+79088008080"
+						>
+							+7 908 800 80 80
+						</a>
+						<a
+								class="footer__menu-link"
+								href="mailto:help@interier.com"
+						>
+							help@interier.com
+						</a>
+						<div class="social">
+							<img
+									alt="VK"
+									class="social__icon"
+									src="./img/vk.svg"
+							>
+							<img
+									alt="Telegram"
+									class="social__icon"
+									src="./img/telegram.svg"
+							>
+							<img
+									alt="Dzen"
+									class="social__icon"
+									src="./img/dzen.svg"
+							>
+						</div>
+					</nav>
+					<form class="subscribe footer__subscription">
+						<label
+								class="subscribe__label"
+								for="subscribe"
+						>
+							Получайте наши новости и обновления
+						</label>
+						<input
+								class="subscribe__input"
+								id="subscribe"
+							name="email"
+							required
+								placeholder="Ваш e-mail"
+								type="email"
+						>
+						<button class="subscribe__button" type="submit">Подписаться</button>
+					</form>
+				</div>
+			</div>
+		</footer>
 	</body>
 </html>

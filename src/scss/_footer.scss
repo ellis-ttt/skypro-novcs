@@ -4,13 +4,13 @@
 .footer {
 	display         : flex;
 	justify-content : center;
-	padding         : $spacing-lg 0 $spacing-2xl;
+	padding         : $spacing-lg 0;
+	min-height      : 207px;
 	background      : $color-gray-light;
 
 	&__content {
-		display         : flex;
-		justify-content : space-between;
-		width           : 100%;
+		display: grid;
+		grid-template-columns: 41fr 20.5fr 32.5fr 26fr;
 	}
 
 	&__menu {
@@ -46,6 +46,7 @@
 	}
 
 	&__input {
+		font-family   : inherit;
 		height        : $space-unit * 5;
 		@include pad-inline(($space-unit * 2) + 1px);
 		border        : 1px solid $color-gray;
@@ -57,6 +58,7 @@
 	}
 
 	&__button {
+		font-family     : inherit;
 		font-size       : $font-size-xs;
 		@include flex-center;
 		height          : $space-unit * 5;
@@ -72,5 +74,26 @@
 			color      : $color-white;
 			background : $color-black;
 		}
+	}
+}
+@media (max-width: 1024px) {
+	.footer__content {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: $spacing-md;
+	}
+
+	.footer__brand {
+		display: none;
+	}
+}
+
+@media (max-width: 640px) {
+	.footer__content {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.footer__subscription {
+		grid-column: span 2;
+		justify-self: center;
 	}
 }
